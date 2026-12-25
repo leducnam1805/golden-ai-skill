@@ -1,0 +1,121 @@
+# Hướng dẫn cài đặt và sử dụng bộ 7 skill
+
+Skill là một bộ chỉ dẫn mà Claude tự mở ra khi việc bạn nhờ khớp với mô tả của nó. Cài một lần, sau đó bạn chỉ cần nhắn như bình thường.
+
+- [Trước khi cài](#1-trước-khi-cài)
+- [Cài đặt](#2-cài-đặt)
+- [Kiểm tra đã cài được chưa](#3-kiểm-tra-đã-cài-được-chưa)
+- [Cách sử dụng](#4-cách-sử-dụng)
+- [Khi gặp lỗi](#5-khi-gặp-lỗi)
+
+## 1. Trước khi cài
+
+Mở [Settings > Capabilities](https://claude.ai/settings/capabilities) và bật **Code execution and file creation**. Skill cần mục này để chạy.
+
+## 2. Cài đặt
+
+Chọn **một** trong các cách dưới đây. Cài hai cách cùng lúc sẽ làm mỗi skill hiện hai lần.
+
+| Bạn đang dùng | Nên chọn |
+|---|---|
+| Điện thoại | Cách A |
+| Máy tính, claude.ai hoặc ứng dụng Claude | Cách B |
+| Claude Code | Cách C |
+
+### Cách A. Bấm lưu trên thẻ skill (điện thoại)
+
+Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện.
+
+1. Mở cuộc trò chuyện có các thẻ skill.
+2. Bấm vào từng thẻ, đọc nội dung rồi lưu.
+3. Nếu thẻ báo cần cập nhật, cập nhật ứng dụng Claude rồi mở lại.
+
+Không có thẻ thì dùng Cách B trên máy tính. Skill cài vào tài khoản của bạn, nên cài trên máy tính xong vẫn dùng được trong ứng dụng trên điện thoại.
+
+### Cách B. Cài cả 7 skill một lần từ repository này (máy tính)
+
+1. Mở [Customize > Plugins](https://claude.ai/customize/plugins).
+2. Bấm **Add**, chọn **Add marketplace**, rồi **Add from a repository**.
+3. Nhập `leducnam1805/golden-ai-skill`.
+4. Chọn plugin **Bộ 7 skill làm việc** và thêm vào.
+
+Nếu không thêm được từ repository:
+
+1. Tải [golden-ai-skill.zip](https://github.com/leducnam1805/golden-ai-skill/raw/main/tai-ve/golden-ai-skill.zip). Không giải nén.
+2. Vào **Customize > Plugins > Add > Upload plugin** và chọn file vừa tải.
+
+### Cách C. Claude Code
+
+Gõ lần lượt trong Claude Code:
+
+```text
+/plugin marketplace add leducnam1805/golden-ai-skill
+/plugin install golden-ai-skill@golden-ai
+```
+
+Nếu bạn đã cài theo Cách A hoặc B bằng cùng tài khoản, Claude Code có thể tự đồng bộ skill về. Gõ `/skills` để xem trước khi cài thêm.
+
+## 3. Kiểm tra đã cài được chưa
+
+1. Mở [Customize > Skills](https://claude.ai/customize/skills), xem có đủ 7 skill và đang bật.
+2. Mở một cuộc trò chuyện **mới** và nhắn: `Dùng skill nghi-truoc cho ý tưởng: mở một buổi học thử cho phụ huynh và học sinh.`
+3. Nếu Claude trả lời có phần Vì sao làm, Làm gì, Làm thế nào thì đã xong.
+
+## 4. Cách sử dụng
+
+### Ba cách gọi
+
+- **Nhắn bình thường.** Claude tự chọn skill khớp với việc bạn nhờ.
+- **Nói tên skill.** Chắc chắn hơn, ví dụ: "Dùng skill so-sanh để...".
+- **Gõ `/`** trong ô tin nhắn rồi chọn skill, nếu ứng dụng của bạn hiện danh sách. Trong Claude Code, bản cài theo Cách C có tên dạng `/golden-ai-skill:nghi-truoc`.
+
+### Câu mẫu cho từng skill
+
+Thay phần trong ngoặc vuông bằng việc của bạn.
+
+| Skill | Nhắn cho Claude |
+|---|---|
+| `nghi-truoc` | Dùng skill nghi-truoc: tôi muốn [việc], vì [lý do]. Có nên làm không? |
+| `bo-tri` | Dùng skill bo-tri: mục tiêu là [mục tiêu], hạn [ngày], có [người, tiền, thiết bị]. |
+| `review-tung-phan` | Dùng skill review-tung-phan cho [phần hoặc file]. Yêu cầu ban đầu là [yêu cầu]. |
+| `nghien-cuu` | Dùng skill nghien-cuu: [câu hỏi]. Tôi cần để quyết định [quyết định]. |
+| `tong-hop` | Dùng skill tong-hop cho các tài liệu này, viết cho [người đọc]. |
+| `so-sanh` | Dùng skill so-sanh: [A] và [B], quan trọng nhất là [tiêu chí]. |
+| `nhin-lai` | Dùng skill nhin-lai: mục tiêu là [mục tiêu], kết quả thật là [kết quả]. |
+
+### Đi hết một việc lớn
+
+1. `nghi-truoc`, rồi bạn duyệt mục tiêu.
+2. `bo-tri`, rồi bạn chốt phương án.
+3. Làm từng phần. Xong phần nào, gọi `review-tung-phan` cho phần đó.
+4. `nhin-lai` khi kết thúc.
+
+Thiếu thông tin thì chen `nghien-cuu`, nhiều tài liệu quá thì `tong-hop`, phân vân thì `so-sanh`. Sơ đồ đầy đủ ở [QUY_TRINH.md](QUY_TRINH.md).
+
+Làm các bước trong cùng một cuộc trò chuyện để Claude dùng được kết quả của bước trước. Nếu mở cuộc trò chuyện mới, hãy dán kết quả cũ vào. Việc nhỏ chỉ cần gọi một skill.
+
+### Để kết quả tốt hơn
+
+- Cho Claude con số, thời hạn và giới hạn thật của bạn.
+- Kiểm tra lại phần "giả định" trong câu trả lời trước khi quyết định.
+- Không dán tên thật, điểm số hoặc thông tin sức khỏe của học sinh. Dùng ký hiệu như HS01.
+
+## 5. Khi gặp lỗi
+
+| Hiện tượng | Cách xử lý |
+|---|---|
+| Không thấy mục Skills, hoặc skill bị mờ | Bật **Code execution and file creation** như ở phần 1. Tài khoản tổ chức thì nhờ quản trị viên bật. |
+| Claude không dùng skill | Kiểm tra skill đang bật, mở cuộc trò chuyện mới, rồi nói rõ tên skill. |
+| Mỗi skill hiện hai lần | Bạn đã cài hai cách. Tắt hoặc xóa một bản. |
+| Tải file zip lên bị báo lỗi | Dùng đúng file zip chưa giải nén ở Cách B. |
+| Không tìm thấy nút như hướng dẫn | Giao diện Claude có thể đã đổi. Xem tài liệu chính thức bên dưới. |
+
+## Nguồn
+
+Các bước cài ở Cách B, Cách C và phần 1 dựa trên tài liệu chính thức của Claude, kiểm tra ngày 25/12/2026. Tài liệu không mô tả riêng các bước cài trên iPhone.
+
+- [Skills overview](https://claude.com/docs/skills/overview)
+- [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+- [Use plugins in Claude](https://support.claude.com/en/articles/13837440-use-plugins-in-claude)
+- [Plugin feature support across platforms](https://claude.com/docs/plugins/platform-support)
+- [Skills trong Claude Code](https://code.claude.com/docs/en/skills)

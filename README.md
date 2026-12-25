@@ -4,9 +4,10 @@ Agent phân tích ý tưởng và tự động hoá công việc startup
 
 ## Bộ 7 skill làm việc cho Claude
 
-Cách làm việc 3 giai đoạn: **Nghĩ trước, Bố trí, Nhìn lại**, kèm bốn skill hỗ trợ. Toàn bộ là file Markdown, không có mã nguồn.
+Cách làm việc 3 giai đoạn: **Nghĩ trước, Bố trí, Nhìn lại**, kèm bốn skill hỗ trợ. Các skill là file Markdown, không có mã Python.
 
-Xem sơ đồ và quy trình ở [QUY_TRINH.md](QUY_TRINH.md).
+- [HUONG_DAN.md](HUONG_DAN.md): cách cài đặt và sử dụng
+- [QUY_TRINH.md](QUY_TRINH.md): sơ đồ và quy trình của 7 skill
 
 | Skill | Dùng khi |
 |---|---|
@@ -18,6 +19,3 @@ Xem sơ đồ và quy trình ở [QUY_TRINH.md](QUY_TRINH.md).
 | [tong-hop](skills/tong-hop/SKILL.md) | Có nhiều tài liệu, cần một bản thống nhất |
 | [so-sanh](skills/so-sanh/SKILL.md) | Có từ hai lựa chọn, cần chọn một |
 
-### Cài đặt với Claude Code
-
-Chép các thư mục trong `skills/` vào `~/.claude/skills/` để dùng cho mọi dự án, hoặc vào `.claude/skills/` của một dự án. Sau đó gọi bằng tên, ví dụ `/nghi-truoc`.

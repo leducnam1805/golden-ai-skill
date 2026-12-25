@@ -1,0 +1,12 @@
+{
+  "name": "golden-ai",
+  "description": "Bộ skill làm việc 3 giai đoạn cho Claude",
+  "owner": { "name": "leducnam1805" },
+  "plugins": [
+    {
+      "name": "golden-ai-skill",
+      "source": "./",
+      "description": "Bộ 7 skill làm việc: Nghĩ trước, Bố trí, Nhìn lại, review, nghiên cứu, tổng hợp, so sánh."
+    }
+  ]
+}
