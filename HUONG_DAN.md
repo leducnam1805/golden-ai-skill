@@ -1,4 +1,4 @@
-# Hướng dẫn cài đặt và sử dụng bộ 7 skill
+# Hướng dẫn cài đặt và sử dụng bộ 8 skill
 
 Skill là một bộ chỉ dẫn mà Claude tự mở ra khi việc bạn nhờ khớp với mô tả của nó. Cài một lần, sau đó bạn chỉ cần nhắn như bình thường.
 
@@ -24,7 +24,7 @@ Chọn **một** trong các cách dưới đây. Cài hai cách cùng lúc sẽ 
 
 ### Cách A. Bấm lưu trên thẻ skill (điện thoại)
 
-Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện.
+Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện. Cần đủ 8 thẻ mới có đủ bộ; thiếu thẻ thì dùng Cách B.
 
 1. Mở cuộc trò chuyện có các thẻ skill.
 2. Bấm vào từng thẻ, đọc nội dung rồi lưu.
@@ -32,12 +32,12 @@ Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện.
 
 Không có thẻ thì dùng Cách B trên máy tính. Skill cài vào tài khoản của bạn, nên cài trên máy tính xong vẫn dùng được trong ứng dụng trên điện thoại.
 
-### Cách B. Cài cả 7 skill một lần từ repository này (máy tính)
+### Cách B. Cài cả 8 skill một lần từ repository này (máy tính)
 
 1. Mở [Customize > Plugins](https://claude.ai/customize/plugins).
 2. Bấm **Add**, chọn **Add marketplace**, rồi **Add from a repository**.
 3. Nhập `leducnam1805/golden-ai-skill`.
-4. Chọn plugin **Bộ 7 skill làm việc** và thêm vào.
+4. Chọn plugin **Bộ 8 skill làm việc** và thêm vào.
 
 Nếu không thêm được từ repository:
 
@@ -57,11 +57,26 @@ Nếu bạn đã cài theo Cách A hoặc B bằng cùng tài khoản, Claude Co
 
 ## 3. Kiểm tra đã cài được chưa
 
-1. Mở [Customize > Skills](https://claude.ai/customize/skills), xem có đủ 7 skill và đang bật.
-2. Mở một cuộc trò chuyện **mới** và nhắn: `Dùng skill nghi-truoc cho ý tưởng: mở một buổi học thử cho phụ huynh và học sinh.`
-3. Nếu Claude trả lời có phần Vì sao làm, Làm gì, Làm thế nào thì đã xong.
+1. Mở [Customize > Skills](https://claude.ai/customize/skills), xem có đủ 8 skill và đang bật.
+2. Mở một cuộc trò chuyện **mới** và nhắn: `Dùng skill dieu-phoi: làm nhà sáng tạo nội dung.`
+3. Nếu Claude mở đầu bằng "Chặng 1/7" và hỏi bạn vài câu thì đã xong.
 
 ## 4. Cách sử dụng
+
+### Cách nhanh nhất: nhập một câu
+
+Nhắn mục tiêu của bạn, ví dụ:
+
+- `Dùng skill dieu-phoi: làm nhà sáng tạo nội dung`
+- `Dùng skill dieu-phoi: mở lớp AI cho học sinh tiểu học`
+
+Claude hỏi lại tối đa 3 câu, rồi tự đi qua các bước. Bạn chỉ cần trả lời khi Claude dừng ở ba chỗ:
+
+1. **Duyệt định hướng:** đồng ý, sửa, hoặc chọn hướng khác.
+2. **Chốt kế hoạch:** xem phần nào Claude làm, phần nào bạn làm.
+3. **Trước việc khó hoàn tác:** tiêu tiền, đăng công khai, gửi tin cho người khác.
+
+Muốn tiếp tục vào hôm khác, mở lại cuộc trò chuyện cũ và nhắn "tiếp tục".
 
 ### Ba cách gọi
 
@@ -75,6 +90,7 @@ Thay phần trong ngoặc vuông bằng việc của bạn.
 
 | Skill | Nhắn cho Claude |
 |---|---|
+| `dieu-phoi` | Dùng skill dieu-phoi: [mục tiêu của bạn]. |
 | `nghi-truoc` | Dùng skill nghi-truoc: tôi muốn [việc], vì [lý do]. Có nên làm không? |
 | `bo-tri` | Dùng skill bo-tri: mục tiêu là [mục tiêu], hạn [ngày], có [người, tiền, thiết bị]. |
 | `review-tung-phan` | Dùng skill review-tung-phan cho [phần hoặc file]. Yêu cầu ban đầu là [yêu cầu]. |
@@ -83,7 +99,9 @@ Thay phần trong ngoặc vuông bằng việc của bạn.
 | `so-sanh` | Dùng skill so-sanh: [A] và [B], quan trọng nhất là [tiêu chí]. |
 | `nhin-lai` | Dùng skill nhin-lai: mục tiêu là [mục tiêu], kết quả thật là [kết quả]. |
 
-### Đi hết một việc lớn
+### Đi hết một việc lớn, tự gọi từng skill
+
+Không dùng `dieu-phoi` thì bạn gọi theo thứ tự này:
 
 1. `nghi-truoc`, rồi bạn duyệt mục tiêu.
 2. `bo-tri`, rồi bạn chốt phương án.
@@ -106,6 +124,7 @@ Làm các bước trong cùng một cuộc trò chuyện để Claude dùng đư
 |---|---|
 | Không thấy mục Skills, hoặc skill bị mờ | Bật **Code execution and file creation** như ở phần 1. Tài khoản tổ chức thì nhờ quản trị viên bật. |
 | Claude không dùng skill | Kiểm tra skill đang bật, mở cuộc trò chuyện mới, rồi nói rõ tên skill. |
+| Đã cài từ trước, chưa thấy skill mới | Cập nhật plugin trong **Customize > Plugins**, hoặc xóa rồi cài lại. |
 | Mỗi skill hiện hai lần | Bạn đã cài hai cách. Tắt hoặc xóa một bản. |
 | Tải file zip lên bị báo lỗi | Dùng đúng file zip chưa giải nén ở Cách B. |
 | Không tìm thấy nút như hướng dẫn | Giao diện Claude có thể đã đổi. Xem tài liệu chính thức bên dưới. |

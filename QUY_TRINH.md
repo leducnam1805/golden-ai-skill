@@ -1,4 +1,6 @@
-# Quy trình làm việc với 7 skill
+# Quy trình làm việc với 8 skill
+
+Bạn nhập một câu, skill **điều phối** (`dieu-phoi`) dẫn bạn đi qua quy trình và gọi 7 skill còn lại khi cần. Bạn cũng có thể gọi riêng từng skill.
 
 Ba skill chính tạo thành một vòng: **Nghĩ trước → Bố trí → (làm) → Nhìn lại**. Ba skill hỗ trợ (nghiên cứu, tổng hợp, so sánh) được gọi khi thiếu thông tin hoặc cần chọn. Skill review là cổng kiểm tra sau mỗi phần.
 
@@ -9,12 +11,20 @@ Ba skill chính tạo thành một vòng: **Nghĩ trước → Bố trí → (l�
                 |
                 v
      +---------------------+
+     | 0. ĐIỀU PHỐI        |
+     | hỏi vài câu, dẫn đi |
+     | qua các bước dưới   |
+     +---------------------+
+                |
+                v
+     +---------------------+
      | 1. NGHĨ TRƯỚC       |<-----------+
      | vì sao, làm gì,     |            |
      | làm thế nào         |            |
      +---------------------+            |
                 |                       |
              [review]                   |
+        BẠN DUYỆT ĐỊNH HƯỚNG            |
                 |                       |
                 v                       |
      +---------------------+            |
@@ -24,6 +34,7 @@ Ba skill chính tạo thành một vòng: **Nghĩ trước → Bố trí → (l�
      +---------------------+            |
                 |                       |
              [review]                   |
+         BẠN CHỐT KẾ HOẠCH              |
                 |                       |
                 v                       |
      +---------------------+            |
@@ -50,13 +61,16 @@ Cùng sơ đồ ở dạng Mermaid, tự vẽ thành hình khi mở trên GitHub
 
 ```mermaid
 flowchart TD
-    A["Ý tưởng hoặc việc mới"] --> N["1. Nghĩ trước<br/>nghi-truoc"]
+    A["Ý tưởng hoặc việc mới"] --> D["0. Điều phối<br/>dieu-phoi"]
+    D --> N["1. Nghĩ trước<br/>nghi-truoc"]
     N --> R1{"Review<br/>đạt chưa?"}
     R1 -- "Chưa" --> N
-    R1 -- "Đạt" --> B["2. Bố trí<br/>bo-tri"]
+    R1 -- "Đạt" --> U1(["Bạn duyệt định hướng"])
+    U1 --> B["2. Bố trí<br/>bo-tri"]
     B --> R2{"Review<br/>đạt chưa?"}
     R2 -- "Chưa" --> B
-    R2 -- "Đạt" --> L["Làm một phần"]
+    R2 -- "Đạt" --> U2(["Bạn chốt kế hoạch"])
+    U2 --> L["Làm một phần"]
     L --> R3{"Review<br/>đạt chưa?"}
     R3 -- "Chưa" --> L
     R3 -- "Đạt, còn phần khác" --> L
@@ -72,10 +86,11 @@ flowchart TD
     H -.-> L
 ```
 
-## 2. Bảy skill
+## 2. Tám skill
 
 | Skill | Gọi khi | Nhận vào | Trả ra |
 |---|---|---|---|
+| `dieu-phoi` | Có mục tiêu lớn, muốn được dẫn đi từ đầu | Một câu, ví dụ "làm nhà sáng tạo nội dung" | Từng chặng của quy trình, dừng ở điểm cần bạn quyết định |
 | `nghi-truoc` | Có việc mới, chưa làm | Ý tưởng | Một trang định hướng, tiêu chuẩn thành công |
 | `bo-tri` | Mục tiêu đã rõ | Trang định hướng | Phương án, lịch trình, nguồn lực |
 | `nhin-lai` | Xong việc hoặc giai đoạn | Mục tiêu và kết quả thật | Chênh lệch, nguyên nhân, việc tiếp tục / dừng / bắt đầu |
@@ -98,6 +113,7 @@ flowchart TD
 
 ## 4. Chọn nhanh
 
+- "Tôi muốn làm..., dẫn tôi từ đầu" → `dieu-phoi`
 - "Tôi có ý tưởng này..." → `nghi-truoc`
 - "Lập kế hoạch cho việc này" → `bo-tri`
 - "Kiểm tra phần này giúp tôi" → `review-tung-phan`
@@ -108,7 +124,19 @@ flowchart TD
 
 Việc nhỏ không cần đi hết vòng: gọi đúng một skill là đủ.
 
-## 5. Ví dụ: mở một buổi học trải nghiệm
+## 5. Ví dụ
+
+### Nhập "làm nhà sáng tạo nội dung" với `dieu-phoi`
+
+1. **Làm rõ:** Claude hỏi tối đa 3 câu, về mục đích, chủ đề và người xem, thời gian mỗi tuần.
+2. **Tìm hiểu:** người xem, kênh cùng chủ đề, cách kiếm tiền, có dẫn nguồn.
+3. **Chọn hướng:** so sánh nền tảng, đề xuất một.
+4. **Chốt định hướng:** một trang tổng hợp. *Dừng để bạn duyệt.*
+5. **Lên kế hoạch:** lịch đăng, chủ đề, thiết bị. *Dừng để bạn chốt.*
+6. **Làm từng phần:** Claude viết kịch bản và tự review. Bạn quay và đăng.
+7. **Rút kinh nghiệm:** bạn đưa số liệu thật, Claude so với mục tiêu.
+
+### Mở một buổi học trải nghiệm, gọi riêng từng skill
 
 1. `nghi-truoc`: vì sao mở, thế nào là buổi học thành công.
 2. `nghien-cuu`, rồi `tong-hop`: phụ huynh cần gì, nơi khác đang làm ra sao.
@@ -122,4 +150,5 @@ Việc nhỏ không cần đi hết vòng: gọi đúng một skill là đủ.
 - Tách riêng: đã xác minh, nhận định chuyên gia, giả định cần kiểm chứng.
 - Con số ước tính phải ghi giả định. Dự báo không được viết như số liệu thật.
 - Quyết định quan trọng do bạn chốt, skill chỉ đề xuất.
-- Skill không tự chạy nối tiếp nhau. Bạn gọi từng skill, hoặc nói "làm theo quy trình 7 skill" và gửi kèm file này.
+- Muốn các bước tự nối nhau thì gọi `dieu-phoi`. Gọi riêng một skill thì chỉ skill đó chạy.
+- `dieu-phoi` luôn dừng ở ba chỗ: duyệt định hướng, chốt kế hoạch, và trước việc khó hoàn tác như tiêu tiền hoặc đăng công khai.
