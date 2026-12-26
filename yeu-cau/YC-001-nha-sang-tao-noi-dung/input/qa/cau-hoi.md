@@ -6,6 +6,8 @@ Trạng thái: chờ, đã trả lời, cần làm rõ, đã chốt. Người h�
 
 | Mã | Ngày | Người hỏi | Câu hỏi | Vì sao cần hỏi | Chặn phần nào | Trạng thái | Vào spec ở |
 |---|---|---|---|---|---|---|---|
-| Q-001 | 2026-12-26 | Điều phối | Mục đích chính của kênh? | Quyết định cả hướng đi và cách đo thành công | Toàn bộ spec | chờ | |
-| Q-002 | 2026-12-26 | Điều phối | Người xem chính là ai? | Quyết định chủ đề, nền tảng, giọng nội dung | Chủ đề, nền tảng, kịch bản | chờ | |
-| Q-003 | 2026-12-26 | Điều phối | Mỗi tuần dành được bao nhiêu thời gian? | Quyết định số lượng và dạng nội dung | Lịch, định dạng | chờ | |
+| Q-001 | 2026-12-26 | Điều phối | Mục đích chính của kênh? | Quyết định cả hướng đi và cách đo thành công | Duyệt spec, tạm dùng GD-01 | chờ | |
+| Q-002 | 2026-12-26 | Điều phối | Người xem chính là ai? | Quyết định chủ đề, nền tảng, giọng nội dung | Duyệt spec, tạm dùng GD-02 | chờ | |
+| Q-003 | 2026-12-26 | Điều phối | Mỗi tuần dành được bao nhiêu thời gian? | Quyết định số lượng và dạng nội dung | Duyệt spec, tạm dùng GD-03 | chờ | |
+| Q-004 | 2026-12-26 | Đội thực thi | Bạn muốn xuất hiện thế nào? (ND-04) | Quyết định cách quay và thiết bị | Cách quay video, tạm dùng GD-04 | chờ | |
+| Q-005 | 2026-12-26 | Đội thực thi | Lớp đã đủ điều kiện công khai mời học chưa? | Tránh mời học khi chưa đủ giấy phép | Chỉ việc đăng bài B4 | chờ | |

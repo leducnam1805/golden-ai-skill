@@ -71,3 +71,47 @@
 > - Nhận xét:
 > - Cần làm rõ:
 > - Nội dung chốt:
+
+---
+
+## Q-004. Bạn muốn xuất hiện thế nào?
+
+- [ ] a. lên hình
+- [ ] b. chỉ dùng giọng nói
+- [ ] c. không lộ cả mặt lẫn giọng
+- [ ] Tùy bạn
+
+**Trả lời:**
+
+**Người trả lời, ngày:**
+
+**Trạng thái:** chờ
+
+> **Review**
+>
+> - Người review, ngày:
+> - Nhận xét:
+> - Cần làm rõ:
+> - Nội dung chốt:
+
+---
+
+## Q-005. Lớp đã đủ điều kiện công khai mời học chưa?
+
+- [ ] a. đã đủ
+- [ ] b. đang làm thủ tục
+- [ ] c. chưa làm
+- [ ] Tùy bạn
+
+**Trả lời:**
+
+**Người trả lời, ngày:**
+
+**Trạng thái:** chờ
+
+> **Review**
+>
+> - Người review, ngày:
+> - Nhận xét:
+> - Cần làm rõ:
+> - Nội dung chốt:

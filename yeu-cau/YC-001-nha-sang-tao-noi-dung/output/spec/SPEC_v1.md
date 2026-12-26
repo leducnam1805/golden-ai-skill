@@ -1,48 +1,99 @@
 # SPEC v1: Làm nhà sáng tạo nội dung
 
 - **Yêu cầu:** YC-001
-- **Trạng thái:** chưa viết, đang chờ Q-001 đến Q-003
-- **Duyệt:** (ngày, lời duyệt của người dùng)
+- **Trạng thái:** chờ duyệt
+- **Duyệt:** chưa có. Người dùng chưa trả lời Q-001 đến Q-003 và chưa duyệt bản này.
+- **Vì sao đã có bản nháp kết quả:** ngày 2026-12-26 người dùng nhắn "làm đi rồi push lên github cho tôi xem". Điều phối hiểu là làm trước một ví dụ mẫu để xem. Lời này không được tính là duyệt spec.
 
-Nguồn của mỗi mục: `[YC]` yêu cầu gốc, `[Q-001]` câu hỏi, `[GD-01]` giả định, hoặc liên kết nghiên cứu.
+Nguồn của mỗi mục: `[YC]` yêu cầu gốc, `[Q-001]` câu hỏi, `[GD-01]` giả định, `[NC-1]` mục trong [nghiên cứu](../ket-qua/00-nghien-cuu.md), `[TL-09]` [tài liệu 09 của đề án](https://github.com/leducnam1805/golden-ai-education/blob/main/09_GO_TO_MARKET.md).
 
 ## 1. Mục tiêu
 
+Mở một kênh nội dung và giữ được nhịp đăng trong 4 tuần, để phụ huynh có con 7 đến 11 tuổi biết tới và nhắn hỏi GOLDEN FUTURE KIDS. `[YC]` `[GD-01]` `[GD-02]`
+
+Dấu hiệu thành công là **có phụ huynh nhắn hỏi**, không phải lượt xem. `[TL-09]` Chưa có số liệu nền nên chưa đặt mức cần đạt.
+
 ## 2. Phạm vi
 
-**Làm:**
+**Làm:** định hướng kênh, chọn nền tảng, lịch 4 tuần, 4 kịch bản video, 4 bài viết, hướng dẫn quay và đăng, bảng theo dõi số liệu.
 
-**Không làm:**
+**Không làm trong lần này:** quay, dựng, lập trang, đăng bài, chạy quảng cáo trả tiền, thiết kế logo. Ba việc đầu là phần của người dùng.
 
 ## 3. Yêu cầu chi tiết
 
 | Mã | Yêu cầu | Nguồn |
 |---|---|---|
+| S-01 | Định hướng kênh trong một trang: người xem, lời hứa, trụ cột, giọng, điều không làm | [YC] [GD-01] [GD-02] |
+| S-02 | Chọn một nền tảng chính, có so sánh | [GD-02] [NC-1] [NC-2] |
+| S-03 | Lịch 4 tuần, mỗi tuần 1 video và 1 bài viết | [GD-03] |
+| S-04 | 4 kịch bản video dọc, lời thoại tối đa 170 tiếng, có cảnh quay, chữ trên màn hình và lời đăng | [GD-03] [GD-05] |
+| S-05 | 4 bài viết hoàn chỉnh; chỗ nào cần thông tin thật thì để trong ngoặc vuông | [GD-01] |
+| S-06 | Quay được mà không cần lộ mặt: tay, màn hình, giọng nói | [GD-04] |
+| S-07 | Không có hình, tên, giọng của trẻ | [NC-3] |
+| S-08 | Dùng giọng thật và cảnh quay thật; nếu dùng AI tạo hình, tiếng thì gắn nhãn | [NC-4] |
+| S-09 | Không hứa kết quả học tập, không bịa lời khen hay số học viên | [TL-09] |
+| S-10 | Hướng dẫn quay, dựng, đăng cho người mới, trong một trang | [GD-03] |
+| S-11 | Bài mời học chỉ đăng khi đã xác nhận giấy phép và lịch lớp | [NC-5] |
+| S-12 | Bảng theo dõi số liệu, để trống chờ số thật | [YC] |
 
 ## 4. Tiêu chuẩn nghiệm thu
 
 | Mục spec | Tiêu chuẩn | Cách kiểm tra |
 |---|---|---|
+| S-01 | Đủ 5 phần | Đọc |
+| S-02 | Có bảng so sánh, một đề xuất, điều kiện đổi lựa chọn | Đọc |
+| S-03 | Đủ 8 nội dung, mỗi nội dung dẫn tới một kịch bản hoặc bài viết có thật | Đếm, mở liên kết |
+| S-04 | Mỗi kịch bản tối đa 170 tiếng lời thoại, đủ 4 phần | Đếm tiếng |
+| S-04 | Lời giải thích về Scratch đúng khi làm thật | Dựng thử trong Scratch |
+| S-05 | 4 bài, không có thông tin tự bịa | Đọc |
+| S-06, S-07, S-08, S-09 | Không vi phạm ở bất kỳ nội dung nào | Soát từng nội dung |
+| S-10 | Người chưa từng quay làm theo được | Người dùng thử với video 1 |
+| S-11 | Bài mời học có cảnh báo và chỗ trống rõ ràng | Đọc |
+| S-12 | Có chỗ ghi số liệu cho cả 8 nội dung | Đếm |
 
 ## 5. Giới hạn
+
+- **Thời gian:** dưới 5 giờ mỗi tuần. `[GD-03]`
+- **Tiền:** ưu tiên công cụ miễn phí, không chạy quảng cáo. `[GD-06]`
+- **Quy định:** bảo vệ dữ liệu cá nhân của trẻ, gắn nhãn nội dung AI, giấy phép trước khi tuyển sinh. `[NC-3]` `[NC-4]` `[NC-5]` Đây là phần tra cứu, chưa có luật sư xác nhận.
 
 ## 6. Cách làm và lịch
 
 | Phần | Kết quả | Ai làm | Thời hạn | Phụ thuộc |
 |---|---|---|---|---|
+| 1 | Nghiên cứu, định hướng, nền tảng | Claude | Xong bản nháp 2026-12-26 | |
+| 2 | Lịch, 4 kịch bản, 4 bài viết | Claude | Xong bản nháp 2026-12-26 | Phần 1 |
+| 3 | Duyệt spec, sửa giả định sai | Người dùng | Trước Tuần 1 | |
+| 4 | Lập trang, quay và đăng | Người dùng | Tuần 1 đến Tuần 4 | Phần 3 |
+| 5 | Xem số liệu, chọn nội dung làm tiếp | Người dùng cùng Claude | Cuối Tuần 4 | Phần 4 |
+
+"Tuần 1" là tuần người dùng bắt đầu, chưa gắn ngày.
+
+**Khác với tài liệu 09:** tài liệu đó đề xuất 3 bài Facebook và 1 video TikTok mỗi tuần. Spec này giảm còn 2 nội dung để vừa GD-03. Nếu có nhiều thời gian hơn thì quay lại nhịp cũ.
 
 ## 7. Giả định
 
 | Mã | Giả định | Nếu sai thì sao | Cách kiểm tra |
 |---|---|---|---|
+| GD-01 | Kênh để thu hút phụ huynh cho GOLDEN FUTURE KIDS (thay cho Q-001) | Đổi mục tiêu, bài viết 3 và 4, cách đo. Nếu muốn agent AI làm nội dung thì phải viết lại toàn bộ | Người dùng trả lời Q-001 |
+| GD-02 | Người xem chính là phụ huynh có con 7 đến 11 tuổi (thay cho Q-002) | Đổi chủ đề, nền tảng, giọng | Người dùng trả lời Q-002 |
+| GD-03 | Mỗi tuần có dưới 5 giờ (thay cho Q-003) | Tăng số nội dung | Người dùng trả lời Q-003 |
+| GD-04 | Người dùng chưa muốn lộ mặt (thay cho Q-004) | Thêm cảnh nói trước ống kính | Người dùng trả lời Q-004 |
+| GD-05 | Nói khoảng 3 tiếng mỗi giây, nên 170 tiếng dài khoảng 57 giây | Rút hoặc thêm lời | Đọc thử, bấm giờ |
+| GD-06 | Chưa có ngân sách quảng cáo | Thêm phương án trả tiền | Hỏi khi cần |
 
 ## 8. Câu hỏi còn mở
 
 | Mã | Câu hỏi | Đang chặn phần nào |
 |---|---|---|
+| Q-001 | Mục đích chính của kênh? | Duyệt spec |
+| Q-002 | Người xem chính là ai? | Duyệt spec |
+| Q-003 | Mỗi tuần dành được bao nhiêu thời gian? | Duyệt spec |
+| Q-004 | Bạn muốn xuất hiện thế nào? | Cách quay video |
+| Q-005 | Lớp đã đủ điều kiện công khai mời học chưa? | Chỉ bài viết 4 |
 
 ## 9. Lịch sử thay đổi
 
 | Phiên bản | Ngày | Đổi gì | Vì sao | Phần phải làm lại |
 |---|---|---|---|---|
-| v1 | | Bản đầu | | |
+| v1 | 2026-12-26 | Bản đầu, dựa trên giả định | Người dùng muốn xem ví dụ mẫu trước khi trả lời | |
