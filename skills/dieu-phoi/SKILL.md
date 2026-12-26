@@ -23,6 +23,7 @@ Nếu không có agent riêng thì Claude tự đóng vai đội thực thi. Khi
 yeu-cau/
 ├── ho-so-nguoi-dung.md      dùng chung mọi việc
 ├── ngan-hang-cau-hoi.md     câu hỏi đã duyệt và câu đang chờ duyệt
+├── bo-cau-hoi-theo-nganh.md   bộ câu hỏi soạn sẵn cho từng ngành, nếu có
 ├── danh-sach-yeu-cau.md     mọi yêu cầu, để phát hiện trùng
 └── YC-001-ten-viec/
     ├── input/
@@ -61,6 +62,7 @@ Nếu có thư mục `mau/` cạnh file này thì sao chép mẫu trong đó: `m
 
 - Mỗi lượt tối đa 3 câu, câu làm đổi hướng nhiều nhất đứng trước. Mỗi câu kèm 2 đến 4 lựa chọn để trả lời nhanh. Thường trước khi viết spec chỉ cần một hoặc hai lượt.
 - Ưu tiên câu đã duyệt trong ngân hàng nếu hợp với loại việc. Không dùng câu đang chờ duyệt.
+- Có `bo-cau-hoi-theo-nganh.md` thì chọn bộ khớp với ngành của yêu cầu và chỉ đọc phần đó. Yêu cầu thuộc hai ngành thì lấy câu làm đổi hướng nhiều nhất từ mỗi bộ, vẫn giữ tối đa 3 câu một lượt. Không có bộ khớp thì dùng câu chung và soạn câu mới. Ghi mã gốc của câu, ví dụ `BH-03`, vào cột Vì sao cần hỏi.
 - Không hỏi điều đã có trong yêu cầu gốc, tài liệu hoặc hồ sơ. Nếu hồ sơ có thể đã cũ thì hỏi xác nhận trong một câu.
 - Trước khi hỏi, so với câu đã hỏi trong yêu cầu này, trong các yêu cầu liên quan và trong hồ sơ. Hai câu trùng khi câu trả lời của câu này dùng được cho câu kia, dù viết khác chữ. Trùng thì dùng lại câu trả lời cũ và hỏi xác nhận nếu có thể đã đổi.
 

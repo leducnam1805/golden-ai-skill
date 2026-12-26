@@ -12,6 +12,7 @@ Cách làm việc 3 giai đoạn: **Nghĩ trước, Bố trí, Nhìn lại**, k�
 - [QUY_TRINH.md](QUY_TRINH.md): sơ đồ và quy trình của 9 skill
 - [Folder mẫu](skills/dieu-phoi/mau): input và output của mỗi yêu cầu
 - [Hồ sơ yêu cầu](yeu-cau): các yêu cầu đang chạy
+- [Bộ câu hỏi theo ngành](yeu-cau/bo-cau-hoi-theo-nganh.md): 10 ngành
 
 | Skill | Dùng khi |
 |---|---|

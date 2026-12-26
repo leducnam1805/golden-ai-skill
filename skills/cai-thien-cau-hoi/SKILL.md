@@ -13,6 +13,7 @@ Trong folder `yeu-cau/`:
 
 - `YC-*/input/`: yêu cầu gốc, câu hỏi, trả lời kèm review, history
 - `YC-*/output/`: các phiên bản spec, review, nghiệm thu
+- `bo-cau-hoi-theo-nganh.md`: bộ câu hỏi soạn sẵn, nếu có
 - `ngan-hang-cau-hoi.md`: câu đã duyệt, đang chờ, đã từ chối
 - `ho-so-nguoi-dung.md`: điều đã biết về người dùng
 

@@ -69,6 +69,7 @@ flowchart TD
 yeu-cau/
 ├── ho-so-nguoi-dung.md       dùng chung mọi việc
 ├── ngan-hang-cau-hoi.md      câu hỏi đã duyệt, chờ duyệt, đã từ chối
+├── bo-cau-hoi-theo-nganh.md  10 bộ câu hỏi soạn sẵn
 ├── danh-sach-yeu-cau.md      mọi yêu cầu, để phát hiện trùng
 └── YC-001-ten-viec/
     ├── input/
