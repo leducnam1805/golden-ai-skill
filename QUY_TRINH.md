@@ -1,92 +1,92 @@
-# Quy trình làm việc với 8 skill
+# Quy trình làm việc với 9 skill
 
-Bạn nhập một câu, skill **điều phối** (`dieu-phoi`) dẫn bạn đi qua quy trình và gọi 7 skill còn lại khi cần. Bạn cũng có thể gọi riêng từng skill.
-
-Ba skill chính tạo thành một vòng: **Nghĩ trước → Bố trí → (làm) → Nhìn lại**. Ba skill hỗ trợ (nghiên cứu, tổng hợp, so sánh) được gọi khi thiếu thông tin hoặc cần chọn. Skill review là cổng kiểm tra sau mỗi phần.
+Bạn nhập một yêu cầu, skill **điều phối** (`dieu-phoi`) tiếp nhận, hỏi đáp, viết spec, rồi giao cho các skill hoặc agent thực thi. Mọi trao đổi được lưu trong folder `input`, mọi kết quả nằm trong `output`. Bạn cũng có thể gọi riêng từng skill.
 
 ## 1. Sơ đồ tổng
 
-```text
-        Ý TƯỞNG / VIỆC MỚI
-                |
-                v
-     +---------------------+
-     | 0. ĐIỀU PHỐI        |
-     | hỏi vài câu, dẫn đi |
-     | qua các bước dưới   |
-     +---------------------+
-                |
-                v
-     +---------------------+
-     | 1. NGHĨ TRƯỚC       |<-----------+
-     | vì sao, làm gì,     |            |
-     | làm thế nào         |            |
-     +---------------------+            |
-                |                       |
-             [review]                   |
-        BẠN DUYỆT ĐỊNH HƯỚNG            |
-                |                       |
-                v                       |
-     +---------------------+            |
-     | 2. BỐ TRÍ           |            |
-     | cách làm, lịch,     |            |
-     | nguồn lực           |            |
-     +---------------------+            |
-                |                       |
-             [review]                   |
-         BẠN CHỐT KẾ HOẠCH              |
-                |                       |
-                v                       |
-     +---------------------+            |
-     | LÀM TỪNG PHẦN       |<--+        |
-     +---------------------+   |        |
-                |              | còn    |
-             [review] ---------+ phần   |
-                |                       |
-                | xong các phần         |
-                v                       |
-     +---------------------+            |
-     | 3. NHÌN LẠI         |            |
-     | chênh lệch, vấn đề, |------------+
-     | tổng kết            |  vòng sau
-     +---------------------+
+Cách làm giống mô hình công ty Nhật nhận việc và đội Việt Nam thực hiện:
 
-Gọi thêm ở bất kỳ bước nào:
-  thiếu thông tin      -> nghien-cuu
-  quá nhiều tài liệu   -> tong-hop
-  phân vân lựa chọn    -> so-sanh
+| Mô hình | Trong bộ skill |
+|---|---|
+| Khách hàng | Bạn |
+| Công ty Nhật: tiếp nhận, phân tích, viết spec | `dieu-phoi` | Có yêu cầu lớn, muốn được dẫn đi từ đầu | Một câu, ví dụ "làm nhà sáng tạo nội dung" | Hỏi đáp, spec để duyệt, kết quả để nghiệm thu |
+| `cai-thien-cau-hoi` | Sau khi bàn giao một yêu cầu | Hỏi đáp và history đã lưu | Tối đa 3 đề xuất sửa câu hỏi, chờ bạn duyệt |
+| Đội Việt Nam: đọc spec, hỏi lại, thực hiện | Skill hoặc agent thực thi |
+
+```text
+BẠN                 ĐIỀU PHỐI                ĐỘI THỰC THI
+ |                      |                         |
+ |--- yêu cầu --------->| 1. Tiếp nhận            |
+ |                      | 2. Phân tích            |
+ |<-- câu hỏi (Q) ------| 3. Hỏi đáp              |
+ |--- trả lời --------->|                         |
+ |                      | 4. Viết spec            |
+ |<-- spec -------------| 5. BẠN DUYỆT SPEC       |
+ |--- đồng ý ---------->|                         |
+ |                      |--- spec đã duyệt ------>| 6. Đọc, hỏi lại
+ |                      |<-- câu hỏi -------------|
+ |                      |--- theo mục S-xx ------>| (spec đã có)
+ |<-- hỏi tiếp ---------|                         | (spec chưa có)
+ |--- trả lời --------->|--- trả lời ------------>|
+ |                      |                         | 7. Làm từng phần,
+ |                      |<-- kết quả -------------|    review từng phần
+ |<-- bàn giao ---------| 8. BẠN NGHIỆM THU       |
+ |--- nghiệm thu ------>|                         |
+ |                      | 9. Cải thiện câu hỏi    |
+ |<-- câu hỏi mới ------|    BẠN DUYỆT            |
 ```
 
-Cùng sơ đồ ở dạng Mermaid, tự vẽ thành hình khi mở trên GitHub:
+Cùng quy trình ở dạng Mermaid, tự vẽ thành hình khi mở trên GitHub:
 
 ```mermaid
 flowchart TD
-    A["Ý tưởng hoặc việc mới"] --> D["0. Điều phối<br/>dieu-phoi"]
-    D --> N["1. Nghĩ trước<br/>nghi-truoc"]
-    N --> R1{"Review<br/>đạt chưa?"}
-    R1 -- "Chưa" --> N
-    R1 -- "Đạt" --> U1(["Bạn duyệt định hướng"])
-    U1 --> B["2. Bố trí<br/>bo-tri"]
-    B --> R2{"Review<br/>đạt chưa?"}
-    R2 -- "Chưa" --> B
-    R2 -- "Đạt" --> U2(["Bạn chốt kế hoạch"])
-    U2 --> L["Làm một phần"]
-    L --> R3{"Review<br/>đạt chưa?"}
-    R3 -- "Chưa" --> L
-    R3 -- "Đạt, còn phần khác" --> L
-    R3 -- "Đạt, xong các phần" --> K["3. Nhìn lại<br/>nhin-lai"]
-    K -- "Bài học cho vòng sau" --> N
-
-    subgraph H["Skill hỗ trợ"]
-        C["Nghiên cứu<br/>nghien-cuu"] --> T["Tổng hợp<br/>tong-hop"]
-        T --> S["So sánh<br/>so-sanh"]
-    end
-    H -.-> N
-    H -.-> B
-    H -.-> L
+    A["Yêu cầu của bạn"] --> P1["1. Tiếp nhận<br/>lưu nguyên văn vào input"]
+    P1 --> P2["2. Phân tích<br/>so với skill, agent sẵn có"]
+    P2 --> P3["3. Hỏi đáp với bạn<br/>Q-001, Q-002..."]
+    P3 -- "còn thiếu" --> P3
+    P3 -- "đã chốt" --> P4["4. Viết spec"]
+    P4 --> P5{"5. Bạn duyệt spec?"}
+    P5 -- "sửa" --> P4
+    P5 -- "đồng ý" --> P6["6. Đội thực thi đọc spec, hỏi lại"]
+    P6 -- "spec chưa có câu trả lời" --> U["Điều phối hỏi bạn"]
+    U -- "làm rõ" --> P6
+    U -- "đổi nội dung đã chốt" --> P4
+    P6 -- "đã rõ" --> P7["7. Làm từng phần"]
+    P7 --> R{"Review theo spec"}
+    R -- "chưa đạt, hoặc còn phần khác" --> P7
+    R -- "đạt hết" --> P8{"8. Bạn nghiệm thu?"}
+    P8 -- "chưa" --> P7
+    P8 -- "xong" --> P9["9. Cải thiện câu hỏi<br/>cai-thien-cau-hoi"]
+    P9 -- "câu hỏi bạn đã duyệt" --> P3
 ```
 
-## 2. Tám skill
+### Folder của mỗi yêu cầu
+
+```text
+yeu-cau/
+├── ho-so-nguoi-dung.md       dùng chung mọi việc
+├── ngan-hang-cau-hoi.md      câu hỏi đã duyệt, chờ duyệt, đã từ chối
+└── YC-001-ten-viec/
+    ├── input/
+    │   ├── yeu-cau-goc.md    nguyên văn, không sửa
+    │   ├── tai-lieu/         file bạn gửi kèm
+    │   ├── qa/               câu hỏi, có mã và trạng thái
+    │   ├── tra-loi/          câu trả lời theo mã câu hỏi
+    │   └── history/          diễn biến từng bước, để phân tích
+    └── output/
+        ├── spec/             SPEC_v1, SPEC_v2...
+        ├── ket-qua/          sản phẩm từng phần
+        └── review/           kiểm tra và nghiệm thu
+```
+
+Folder mẫu để trống nằm ở [skills/dieu-phoi/mau](skills/dieu-phoi/mau). Hồ sơ thật có thể chứa thông tin riêng, nên để ở thư mục file của dự án, không đưa lên repository công khai này.
+
+### Hai quy tắc giữ quy trình chặt
+
+- **Thay đổi sau khi chốt** thì tạo phiên bản spec mới, ghi đổi gì và vì sao, rồi bạn duyệt lại. Không sửa đè bản cũ.
+- **Câu hỏi chỉ chặn phần việc liên quan.** Các phần khác vẫn chạy tiếp.
+
+## 2. Chín skill
 
 | Skill | Gọi khi | Nhận vào | Trả ra |
 |---|---|---|---|
@@ -99,7 +99,9 @@ flowchart TD
 | `tong-hop` | Có nhiều tài liệu | Các tài liệu | Một bản thống nhất |
 | `so-sanh` | Có từ hai lựa chọn | Các lựa chọn | Đề xuất và bảng so sánh |
 
-## 3. Quy trình từng bước
+## 3. Khi tự gọi từng skill
+
+Không dùng `dieu-phoi` thì đi theo vòng **Nghĩ trước → Bố trí → Làm → Nhìn lại**:
 
 1. **Nghĩ trước.** Thiếu dữ liệu thì gọi `nghien-cuu`. Xong thì review. **Bạn duyệt mục tiêu.**
 2. **Bố trí.** Có nhiều cách làm thì gọi `so-sanh`. Xong thì review. **Bạn chốt phương án.**
@@ -114,6 +116,8 @@ flowchart TD
 ## 4. Chọn nhanh
 
 - "Tôi muốn làm..., dẫn tôi từ đầu" → `dieu-phoi`
+- "Làm tiếp YC-001" → `dieu-phoi`
+- "Câu hỏi lần trước chưa sát, sửa giúp tôi" → `cai-thien-cau-hoi`
 - "Tôi có ý tưởng này..." → `nghi-truoc`
 - "Lập kế hoạch cho việc này" → `bo-tri`
 - "Kiểm tra phần này giúp tôi" → `review-tung-phan`
@@ -128,13 +132,15 @@ Việc nhỏ không cần đi hết vòng: gọi đúng một skill là đủ.
 
 ### Nhập "làm nhà sáng tạo nội dung" với `dieu-phoi`
 
-1. **Làm rõ:** Claude hỏi tối đa 3 câu, về mục đích, chủ đề và người xem, thời gian mỗi tuần.
-2. **Tìm hiểu:** người xem, kênh cùng chủ đề, cách kiếm tiền, có dẫn nguồn.
-3. **Chọn hướng:** so sánh nền tảng, đề xuất một.
-4. **Chốt định hướng:** một trang tổng hợp. *Dừng để bạn duyệt.*
-5. **Lên kế hoạch:** lịch đăng, chủ đề, thiết bị. *Dừng để bạn chốt.*
-6. **Làm từng phần:** Claude viết kịch bản và tự review. Bạn quay và đăng.
-7. **Rút kinh nghiệm:** bạn đưa số liệu thật, Claude so với mục tiêu.
+1. **Tiếp nhận:** lưu nguyên văn câu này vào `YC-001`.
+2. **Phân tích:** Claude lo được tìm hiểu, kế hoạch, kịch bản. Quay và đăng là phần của bạn.
+3. **Hỏi đáp:** mục đích, chủ đề và người xem, thời gian mỗi tuần.
+4. **Viết spec:** tìm hiểu người xem, so sánh nền tảng, gom thành spec có tiêu chuẩn nghiệm thu.
+5. **Duyệt spec:** *dừng để bạn duyệt.*
+6. **Hỏi lại:** người viết kịch bản hỏi "video dài bao lâu?". Spec chưa có thì Claude hỏi bạn.
+7. **Thực hiện:** viết từng nhóm kịch bản, review theo spec.
+8. **Bàn giao:** *dừng để bạn nghiệm thu.*
+9. **Cải thiện:** độ dài video đáng lẽ nên hỏi từ đầu, nên Claude đề xuất thêm câu này cho lần sau. *Bạn duyệt.*
 
 ### Mở một buổi học trải nghiệm, gọi riêng từng skill
 
@@ -151,4 +157,5 @@ Việc nhỏ không cần đi hết vòng: gọi đúng một skill là đủ.
 - Con số ước tính phải ghi giả định. Dự báo không được viết như số liệu thật.
 - Quyết định quan trọng do bạn chốt, skill chỉ đề xuất.
 - Muốn các bước tự nối nhau thì gọi `dieu-phoi`. Gọi riêng một skill thì chỉ skill đó chạy.
-- `dieu-phoi` luôn dừng ở ba chỗ: duyệt định hướng, chốt kế hoạch, và trước việc khó hoàn tác như tiêu tiền hoặc đăng công khai.
+- `dieu-phoi` dừng chờ bạn khi: hỏi đáp, duyệt spec, đội thực thi hỏi điều spec chưa có, nghiệm thu, và trước việc khó hoàn tác như tiêu tiền hoặc đăng công khai.
+- Câu hỏi mới do `cai-thien-cau-hoi` đề xuất chỉ được dùng sau khi bạn duyệt.

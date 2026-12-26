@@ -1,4 +1,4 @@
-# Hướng dẫn cài đặt và sử dụng bộ 8 skill
+# Hướng dẫn cài đặt và sử dụng bộ 9 skill
 
 Skill là một bộ chỉ dẫn mà Claude tự mở ra khi việc bạn nhờ khớp với mô tả của nó. Cài một lần, sau đó bạn chỉ cần nhắn như bình thường.
 
@@ -24,7 +24,7 @@ Chọn **một** trong các cách dưới đây. Cài hai cách cùng lúc sẽ 
 
 ### Cách A. Bấm lưu trên thẻ skill (điện thoại)
 
-Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện. Cần đủ 8 thẻ mới có đủ bộ; thiếu thẻ thì dùng Cách B.
+Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện. Cần đủ 9 thẻ mới có đủ bộ; thiếu thẻ thì dùng Cách B.
 
 1. Mở cuộc trò chuyện có các thẻ skill.
 2. Bấm vào từng thẻ, đọc nội dung rồi lưu.
@@ -32,12 +32,12 @@ Dùng khi Claude đã gửi thẻ đề xuất skill trong cuộc trò chuyện.
 
 Không có thẻ thì dùng Cách B trên máy tính. Skill cài vào tài khoản của bạn, nên cài trên máy tính xong vẫn dùng được trong ứng dụng trên điện thoại.
 
-### Cách B. Cài cả 8 skill một lần từ repository này (máy tính)
+### Cách B. Cài cả 9 skill một lần từ repository này (máy tính)
 
 1. Mở [Customize > Plugins](https://claude.ai/customize/plugins).
 2. Bấm **Add**, chọn **Add marketplace**, rồi **Add from a repository**.
 3. Nhập `leducnam1805/golden-ai-skill`.
-4. Chọn plugin **Bộ 8 skill làm việc** và thêm vào.
+4. Chọn plugin **Bộ 9 skill làm việc** và thêm vào.
 
 Nếu không thêm được từ repository:
 
@@ -57,9 +57,9 @@ Nếu bạn đã cài theo Cách A hoặc B bằng cùng tài khoản, Claude Co
 
 ## 3. Kiểm tra đã cài được chưa
 
-1. Mở [Customize > Skills](https://claude.ai/customize/skills), xem có đủ 8 skill và đang bật.
+1. Mở [Customize > Skills](https://claude.ai/customize/skills), xem có đủ 9 skill và đang bật.
 2. Mở một cuộc trò chuyện **mới** và nhắn: `Dùng skill dieu-phoi: làm nhà sáng tạo nội dung.`
-3. Nếu Claude mở đầu bằng "Chặng 1/7" và hỏi bạn vài câu thì đã xong.
+3. Nếu Claude trả lời có mã `YC-001` và hỏi bạn vài câu có mã `Q-001` thì đã xong.
 
 ## 4. Cách sử dụng
 
@@ -70,13 +70,26 @@ Nhắn mục tiêu của bạn, ví dụ:
 - `Dùng skill dieu-phoi: làm nhà sáng tạo nội dung`
 - `Dùng skill dieu-phoi: mở lớp AI cho học sinh tiểu học`
 
-Claude hỏi lại tối đa 3 câu, rồi tự đi qua các bước. Bạn chỉ cần trả lời khi Claude dừng ở ba chỗ:
+Claude tạo một hồ sơ có mã, ví dụ `YC-001`, rồi đi qua 9 bước. Bạn chỉ cần trả lời khi Claude dừng:
 
-1. **Duyệt định hướng:** đồng ý, sửa, hoặc chọn hướng khác.
-2. **Chốt kế hoạch:** xem phần nào Claude làm, phần nào bạn làm.
-3. **Trước việc khó hoàn tác:** tiêu tiền, đăng công khai, gửi tin cho người khác.
+1. **Hỏi đáp:** mỗi lượt tối đa 3 câu. Trả lời theo mã cho nhanh, ví dụ `Q-001 a, Q-002 b`. Chưa biết thì nói "tùy bạn", Claude sẽ đặt giả định và ghi rõ.
+2. **Duyệt spec:** đọc kỹ phần không làm, tiêu chuẩn nghiệm thu và giả định. Nhắn "duyệt" hoặc chỗ cần sửa. Chưa duyệt thì Claude chưa làm.
+3. **Câu hỏi phát sinh:** khi đang làm mà spec chưa có câu trả lời. Các phần khác vẫn chạy tiếp.
+4. **Nghiệm thu:** so kết quả với tiêu chuẩn trong spec.
+5. **Duyệt câu hỏi mới:** Claude đề xuất cách hỏi tốt hơn cho lần sau, bạn duyệt hoặc bỏ từng câu.
 
-Muốn tiếp tục vào hôm khác, mở lại cuộc trò chuyện cũ và nhắn "tiếp tục".
+Claude cũng luôn hỏi trước khi tiêu tiền, đăng công khai hoặc gửi tin cho người khác.
+
+**Đổi ý sau khi duyệt:** cứ nhắn điều muốn đổi. Claude tạo phiên bản spec mới và xin bạn duyệt phần thay đổi.
+
+**Tiếp tục vào hôm khác:** nhắn `Dùng skill dieu-phoi: làm tiếp YC-001`.
+
+### Hồ sơ được lưu ở đâu
+
+- **Trong một dự án có thư mục file:** Claude lưu vào folder `yeu-cau/` của dự án, lần sau đọc lại được.
+- **Trong cuộc trò chuyện thường:** file có thể không còn ở lần sau. Hãy tải hồ sơ Claude gửi và đính kèm lại khi làm tiếp.
+
+Hỏi đáp có thể chứa thông tin riêng, nên không đưa folder `yeu-cau/` lên repository công khai. Cấu trúc folder xem ở [QUY_TRINH.md](QUY_TRINH.md).
 
 ### Ba cách gọi
 
@@ -90,7 +103,8 @@ Thay phần trong ngoặc vuông bằng việc của bạn.
 
 | Skill | Nhắn cho Claude |
 |---|---|
-| `dieu-phoi` | Dùng skill dieu-phoi: [mục tiêu của bạn]. |
+| `dieu-phoi` | Dùng skill dieu-phoi: [yêu cầu của bạn]. |
+| `cai-thien-cau-hoi` | Dùng skill cai-thien-cau-hoi cho [YC-001]. |
 | `nghi-truoc` | Dùng skill nghi-truoc: tôi muốn [việc], vì [lý do]. Có nên làm không? |
 | `bo-tri` | Dùng skill bo-tri: mục tiêu là [mục tiêu], hạn [ngày], có [người, tiền, thiết bị]. |
 | `review-tung-phan` | Dùng skill review-tung-phan cho [phần hoặc file]. Yêu cầu ban đầu là [yêu cầu]. |
