@@ -23,7 +23,7 @@ Nếu không có agent riêng thì Claude tự đóng vai đội thực thi. Khi
 yeu-cau/
 ├── ho-so-nguoi-dung.md      dùng chung mọi việc
 ├── ngan-hang-cau-hoi.md     câu hỏi đã duyệt và câu đang chờ duyệt
-├── bo-cau-hoi-theo-nganh.md   bộ câu hỏi soạn sẵn cho từng ngành, nếu có
+├── bo-cau-hoi-theo-nganh.md   bộ câu hỏi soạn sẵn cho từng ngành
 ├── danh-sach-yeu-cau.md     mọi yêu cầu, để phát hiện trùng
 └── YC-001-ten-viec/
     ├── input/
@@ -38,7 +38,7 @@ yeu-cau/
         └── review/          kết quả kiểm tra, nghiệm thu
 ```
 
-Nếu có thư mục `mau/` cạnh file này thì sao chép mẫu trong đó: `mau/YC-000-mau/` cho mỗi yêu cầu, ba file còn lại chỉ tạo một lần. Không có thì tự tạo theo sơ đồ trên.
+Nếu có thư mục `mau/` cạnh file này thì sao chép mẫu trong đó: `mau/YC-000-mau/` cho mỗi yêu cầu, các file còn lại chỉ tạo một lần. Không có thì tự tạo theo sơ đồ trên.
 
 **Nơi đặt `yeu-cau/`:** thư mục file của dự án hoặc thư mục làm việc riêng của người dùng. Hỏi đáp có thể chứa thông tin riêng, nên chỉ đưa vào repository công khai khi người dùng yêu cầu, và đọc lại để lược bỏ thông tin riêng trước mỗi lần đưa lên. Nếu nơi đang chạy không giữ được file sang lần sau, nói rõ điều đó, và cuối mỗi lượt có thay đổi thì gửi cho người dùng bản hồ sơ để lưu.
 

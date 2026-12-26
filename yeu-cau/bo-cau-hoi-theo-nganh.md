@@ -2,23 +2,23 @@
 
 10 ngành, mỗi ngành 6 câu chia hai lượt, cộng 4 câu chung. `dieu-phoi` chỉ dùng bộ có trạng thái `đã duyệt`.
 
-**Cách duyệt:** nhắn trong cuộc trò chuyện, ví dụ "duyệt hết", "duyệt bộ 1, 2, 4", hoặc "sửa BH-03 thành...".
+**Muốn sửa câu nào:** nhắn mã câu, ví dụ "sửa BH-03 thành...". Câu sửa lại cần được duyệt trước khi dùng.
 
 **Độ tin cậy:** các câu này do Claude soạn, chưa hỏi thử với khách thật trong từng ngành. Sau vài khách đầu tiên, `cai-thien-cau-hoi` sẽ xem câu nào cần sửa.
 
 | Bộ | Ngành | Mã | Trạng thái |
 |---|---|---|---|
-| 0 | [Câu hỏi chung](#0-câu-hỏi-chung) | CH | chờ duyệt |
-| 1 | [Nhà sáng tạo nội dung](#1-nhà-sáng-tạo-nội-dung) | ND | chờ duyệt |
-| 2 | [Phát triển phần mềm](#2-phát-triển-phần-mềm) | PM | chờ duyệt |
-| 3 | [Hỗ trợ giáo viên giảng dạy](#3-hỗ-trợ-giáo-viên-giảng-dạy) | GV | chờ duyệt |
-| 4 | [Bán hàng](#4-bán-hàng) | BH | chờ duyệt |
-| 5 | [Nhà hàng, quán ăn, cà phê](#5-nhà-hàng-quán-ăn-cà-phê) | FB | chờ duyệt |
-| 6 | [Spa, tóc, nail, làm đẹp](#6-spa-tóc-nail-làm-đẹp) | LD | chờ duyệt |
-| 7 | [Du lịch, lưu trú](#7-du-lịch-lưu-trú) | DL | chờ duyệt |
-| 8 | [Trung tâm đào tạo, lớp học](#8-trung-tâm-đào-tạo-lớp-học) | DT | chờ duyệt |
-| 9 | [Xây dựng, nội thất](#9-xây-dựng-nội-thất) | XD | chờ duyệt |
-| 10 | [Tổ chức sự kiện](#10-tổ-chức-sự-kiện) | SK | chờ duyệt |
+| 0 | [Câu hỏi chung](#0-câu-hỏi-chung) | CH | đã duyệt 2026-12-26 |
+| 1 | [Nhà sáng tạo nội dung](#1-nhà-sáng-tạo-nội-dung) | ND | đã duyệt 2026-12-26 |
+| 2 | [Phát triển phần mềm](#2-phát-triển-phần-mềm) | PM | đã duyệt 2026-12-26 |
+| 3 | [Hỗ trợ giáo viên giảng dạy](#3-hỗ-trợ-giáo-viên-giảng-dạy) | GV | đã duyệt 2026-12-26 |
+| 4 | [Bán hàng](#4-bán-hàng) | BH | đã duyệt 2026-12-26 |
+| 5 | [Nhà hàng, quán ăn, cà phê](#5-nhà-hàng-quán-ăn-cà-phê) | FB | đã duyệt 2026-12-26 |
+| 6 | [Spa, tóc, nail, làm đẹp](#6-spa-tóc-nail-làm-đẹp) | LD | đã duyệt 2026-12-26 |
+| 7 | [Du lịch, lưu trú](#7-du-lịch-lưu-trú) | DL | đã duyệt 2026-12-26 |
+| 8 | [Trung tâm đào tạo, lớp học](#8-trung-tâm-đào-tạo-lớp-học) | DT | đã duyệt 2026-12-26 |
+| 9 | [Xây dựng, nội thất](#9-xây-dựng-nội-thất) | XD | đã duyệt 2026-12-26 |
+| 10 | [Tổ chức sự kiện](#10-tổ-chức-sự-kiện) | SK | đã duyệt 2026-12-26 |
 
 **Cách dùng khi hỏi khách:**
 
