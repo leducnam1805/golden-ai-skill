@@ -15,10 +15,11 @@ Cách làm giống mô hình công ty Nhật nhận việc và đội Việt Nam
 ```text
 BẠN                 ĐIỀU PHỐI                ĐỘI THỰC THI
  |                      |                         |
- |--- yêu cầu --------->| 1. Tiếp nhận            |
+ |--- yêu cầu --------->| 1. Tiếp nhận, dò trùng  |
  |                      | 2. Phân tích            |
  |<-- câu hỏi (Q) ------| 3. Hỏi đáp              |
- |--- trả lời --------->|                         |
+ |--- trả lời --------->|    Review câu trả lời   |
+ |<-- cần làm rõ -------|                         |
  |                      | 4. Viết spec            |
  |<-- spec -------------| 5. BẠN DUYỆT SPEC       |
  |--- đồng ý ---------->|                         |
@@ -39,11 +40,14 @@ Cùng quy trình ở dạng Mermaid, tự vẽ thành hình khi mở trên GitHu
 
 ```mermaid
 flowchart TD
-    A["Yêu cầu của bạn"] --> P1["1. Tiếp nhận<br/>lưu nguyên văn vào input"]
+    A["Yêu cầu của bạn"] --> T{"Trùng với yêu cầu cũ?"}
+    T -- "bạn chọn làm tiếp hoặc gộp" --> OLD["Mở lại yêu cầu cũ"]
+    T -- "khác, hoặc bạn chọn tách" --> P1["1. Tiếp nhận<br/>lưu nguyên văn vào input"]
     P1 --> P2["2. Phân tích<br/>so với skill, agent sẵn có"]
     P2 --> P3["3. Hỏi đáp với bạn<br/>Q-001, Q-002..."]
-    P3 -- "còn thiếu" --> P3
-    P3 -- "đã chốt" --> P4["4. Viết spec"]
+    P3 -- "đã trả lời" --> RV{"Review câu trả lời"}
+    RV -- "cần làm rõ" --> P3
+    RV -- "đã chốt" --> P4["4. Viết spec"]
     P4 --> P5{"5. Bạn duyệt spec?"}
     P5 -- "sửa" --> P4
     P5 -- "đồng ý" --> P6["6. Đội thực thi đọc spec, hỏi lại"]
@@ -65,12 +69,13 @@ flowchart TD
 yeu-cau/
 ├── ho-so-nguoi-dung.md       dùng chung mọi việc
 ├── ngan-hang-cau-hoi.md      câu hỏi đã duyệt, chờ duyệt, đã từ chối
+├── danh-sach-yeu-cau.md      mọi yêu cầu, để phát hiện trùng
 └── YC-001-ten-viec/
     ├── input/
     │   ├── yeu-cau-goc.md    nguyên văn, không sửa
     │   ├── tai-lieu/         file bạn gửi kèm
     │   ├── qa/               câu hỏi, có mã và trạng thái
-    │   ├── tra-loi/          câu trả lời theo mã câu hỏi
+    │   ├── tra-loi/          bạn trả lời tại đây, kèm review
     │   └── history/          diễn biến từng bước, để phân tích
     └── output/
         ├── spec/             SPEC_v1, SPEC_v2...
@@ -79,6 +84,29 @@ yeu-cau/
 ```
 
 Folder mẫu để trống nằm ở [skills/dieu-phoi/mau](skills/dieu-phoi/mau). Hồ sơ thật nằm ở [yeu-cau](yeu-cau). Repository này công khai, nên đọc lại và lược bỏ thông tin riêng trước mỗi lần đưa lên.
+
+### Trạng thái của câu trả lời
+
+| Trạng thái | Ai đổi | Nghĩa là |
+|---|---|---|
+| chờ | Điều phối | Chưa có trả lời |
+| đã trả lời | Người trả lời | Chờ review |
+| cần làm rõ | Người review | Phải hỏi lại |
+| đã chốt | Người review | Vào được spec |
+
+Người trả lời không tự chốt câu của mình. Người review ghi nhận xét, không sửa lời gốc. Mặc định Claude review, bạn có thể chỉ định người khác.
+
+### Phân biệt ý tưởng trùng
+
+So theo ý, không so theo chữ, với bốn điểm: mục tiêu, đối tượng, kết quả cần có, phạm vi.
+
+| Loại | Dấu hiệu | Ví dụ so với "xây kênh TikTok cho phụ huynh, để tuyển sinh" |
+|---|---|---|
+| Trùng | Giống cả bốn điểm | "Làm video TikTok kéo phụ huynh về lớp" |
+| Gần giống | Giống mục tiêu hoặc kết quả, khác ít nhất một điểm | "Tuyển sinh qua hội thảo ở trường": cùng mục tiêu, khác kết quả |
+| Khác | Khác cả mục tiêu và kết quả | "Soạn giáo án AI lớp 3" |
+
+Trùng hoặc gần giống thì bạn quyết định làm tiếp cái cũ, gộp hay tách. Claude không tự gộp.
 
 ### Hai quy tắc giữ quy trình chặt
 
@@ -157,5 +185,5 @@ Việc nhỏ không cần đi hết vòng: gọi đúng một skill là đủ.
 - Con số ước tính phải ghi giả định. Dự báo không được viết như số liệu thật.
 - Quyết định quan trọng do bạn chốt, skill chỉ đề xuất.
 - Muốn các bước tự nối nhau thì gọi `dieu-phoi`. Gọi riêng một skill thì chỉ skill đó chạy.
-- `dieu-phoi` dừng chờ bạn khi: hỏi đáp, duyệt spec, đội thực thi hỏi điều spec chưa có, nghiệm thu, và trước việc khó hoàn tác như tiêu tiền hoặc đăng công khai.
+- `dieu-phoi` dừng chờ bạn khi: hỏi đáp, duyệt spec, đội thực thi hỏi điều spec chưa có, yêu cầu có thể trùng, nghiệm thu, và trước việc khó hoàn tác như tiêu tiền hoặc đăng công khai.
 - Câu hỏi mới do `cai-thien-cau-hoi` đề xuất chỉ được dùng sau khi bạn duyệt.

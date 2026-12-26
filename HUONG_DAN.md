@@ -72,7 +72,7 @@ Nhắn mục tiêu của bạn, ví dụ:
 
 Claude tạo một hồ sơ có mã, ví dụ `YC-001`, rồi đi qua 9 bước. Bạn chỉ cần trả lời khi Claude dừng:
 
-1. **Hỏi đáp:** mỗi lượt tối đa 3 câu. Trả lời theo mã cho nhanh, ví dụ `Q-001 a, Q-002 b`. Chưa biết thì nói "tùy bạn", Claude sẽ đặt giả định và ghi rõ.
+1. **Hỏi đáp:** mỗi lượt tối đa 3 câu, xem cách trả lời ngay bên dưới. Chưa biết thì chọn "tùy bạn", Claude sẽ đặt giả định và ghi rõ.
 2. **Duyệt spec:** đọc kỹ phần không làm, tiêu chuẩn nghiệm thu và giả định. Nhắn "duyệt" hoặc chỗ cần sửa. Chưa duyệt thì Claude chưa làm.
 3. **Câu hỏi phát sinh:** khi đang làm mà spec chưa có câu trả lời. Các phần khác vẫn chạy tiếp.
 4. **Nghiệm thu:** so kết quả với tiêu chuẩn trong spec.
@@ -80,9 +80,24 @@ Claude tạo một hồ sơ có mã, ví dụ `YC-001`, rồi đi qua 9 bước.
 
 Claude cũng luôn hỏi trước khi tiêu tiền, đăng công khai hoặc gửi tin cho người khác.
 
+Yêu cầu mới giống một yêu cầu cũ thì Claude chỉ ra điểm giống, điểm khác và hỏi bạn muốn làm tiếp cái cũ, gộp hay tách.
+
 **Đổi ý sau khi duyệt:** cứ nhắn điều muốn đổi. Claude tạo phiên bản spec mới và xin bạn duyệt phần thay đổi.
 
 **Tiếp tục vào hôm khác:** nhắn `Dùng skill dieu-phoi: làm tiếp YC-001`.
+
+### Trả lời câu hỏi ở đâu
+
+**Cách 1. Trong cuộc trò chuyện.** Nhắn `Q-001 a, Q-002 b`. Claude chép vào file và đổi trạng thái giúp bạn.
+
+**Cách 2. Thẳng trong file `tra-loi.md`** của yêu cầu, ở folder `input/tra-loi/`. Với bản trên GitHub:
+
+1. Mở file, bấm biểu tượng bút chì để sửa.
+2. Đổi `[ ]` thành `[x]` ở lựa chọn của bạn, viết thêm ở dòng Trả lời nếu cần.
+3. Đổi trạng thái từ `chờ` thành `đã trả lời`.
+4. Bấm **Commit changes**, rồi nhắn Claude "đã trả lời YC-001".
+
+Claude, hoặc người bạn chỉ định, sẽ review từng câu: `đã chốt` thì vào spec, `cần làm rõ` thì hỏi lại. Lời gốc của bạn không bị sửa.
 
 ### Hồ sơ được lưu ở đâu
 

@@ -1,11 +1,26 @@
 # Trả lời
 
-Mỗi câu một mục, theo mẫu:
+**Cách trả lời:** đổi `[ ]` thành `[x]` ở lựa chọn của bạn, hoặc viết vào dòng Trả lời. Xong câu nào thì đổi trạng thái câu đó thành `đã trả lời`. Trả lời trong cuộc trò chuyện cũng được, điều phối sẽ chép vào đây.
 
-## Q-000
+**Trạng thái:** `chờ` → `đã trả lời` (người trả lời đổi) → `đã chốt` hoặc `cần làm rõ` (người review đổi).
 
-- **Ngày:**
-- **Người trả lời:** người dùng, hoặc điều phối (kèm mã mục spec)
-- **Nguyên văn:** "..."
-- **Cách hiểu:** (ghi riêng, không trộn với lời người dùng)
-- **Chốt:** (nội dung đưa vào spec)
+---
+
+## Q-000. (câu hỏi)
+
+- [ ] a. (lựa chọn)
+- [ ] b. (lựa chọn)
+- [ ] Tùy bạn
+
+**Trả lời:**
+
+**Người trả lời, ngày:**
+
+**Trạng thái:** chờ
+
+> **Review**
+>
+> - Người review, ngày:
+> - Nhận xét:
+> - Cần làm rõ:
+> - Nội dung chốt:

@@ -11,7 +11,7 @@ Học từ các lần hỏi đáp trước để lần sau hỏi ít hơn mà hi
 
 Trong folder `yeu-cau/`:
 
-- `YC-*/input/`: yêu cầu gốc, câu hỏi, trả lời, history
+- `YC-*/input/`: yêu cầu gốc, câu hỏi, trả lời kèm review, history
 - `YC-*/output/`: các phiên bản spec, review, nghiệm thu
 - `ngan-hang-cau-hoi.md`: câu đã duyệt, đang chờ, đã từ chối
 - `ho-so-nguoi-dung.md`: điều đã biết về người dùng
@@ -25,7 +25,7 @@ Trong folder `yeu-cau/`:
    | Dấu hiệu trong hồ sơ | Thường có nghĩa là |
    |---|---|
    | Trả lời "tùy bạn", bỏ qua | Câu khó, chưa cần, hoặc nên thay bằng giả định |
-   | Phải hỏi lại để làm rõ | Câu mơ hồ, hoặc thiếu lựa chọn gợi ý |
+   | Từng có trạng thái `cần làm rõ` | Câu mơ hồ, hoặc thiếu lựa chọn gợi ý |
    | Người dùng chọn ngoài các gợi ý | Bộ gợi ý chưa sát |
    | Trả lời không làm đổi gì trong spec | Câu thừa |
    | Đã có sẵn trong hồ sơ người dùng | Không cần hỏi nữa |
