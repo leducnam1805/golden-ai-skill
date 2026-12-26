@@ -9,8 +9,7 @@ Cách làm giống mô hình công ty Nhật nhận việc và đội Việt Nam
 | Mô hình | Trong bộ skill |
 |---|---|
 | Khách hàng | Bạn |
-| Công ty Nhật: tiếp nhận, phân tích, viết spec | `dieu-phoi` | Có yêu cầu lớn, muốn được dẫn đi từ đầu | Một câu, ví dụ "làm nhà sáng tạo nội dung" | Hỏi đáp, spec để duyệt, kết quả để nghiệm thu |
-| `cai-thien-cau-hoi` | Sau khi bàn giao một yêu cầu | Hỏi đáp và history đã lưu | Tối đa 3 đề xuất sửa câu hỏi, chờ bạn duyệt |
+| Công ty Nhật: tiếp nhận, phân tích, viết spec | `dieu-phoi` |
 | Đội Việt Nam: đọc spec, hỏi lại, thực hiện | Skill hoặc agent thực thi |
 
 ```text
@@ -90,7 +89,8 @@ Folder mẫu để trống nằm ở [skills/dieu-phoi/mau](skills/dieu-phoi/mau
 
 | Skill | Gọi khi | Nhận vào | Trả ra |
 |---|---|---|---|
-| `dieu-phoi` | Có mục tiêu lớn, muốn được dẫn đi từ đầu | Một câu, ví dụ "làm nhà sáng tạo nội dung" | Từng chặng của quy trình, dừng ở điểm cần bạn quyết định |
+| `dieu-phoi` | Có yêu cầu lớn, muốn được dẫn đi từ đầu | Một câu, ví dụ "làm nhà sáng tạo nội dung" | Hỏi đáp, spec để duyệt, kết quả để nghiệm thu |
+| `cai-thien-cau-hoi` | Sau khi bàn giao một yêu cầu | Hỏi đáp và history đã lưu | Tối đa 3 đề xuất sửa câu hỏi, chờ bạn duyệt |
 | `nghi-truoc` | Có việc mới, chưa làm | Ý tưởng | Một trang định hướng, tiêu chuẩn thành công |
 | `bo-tri` | Mục tiêu đã rõ | Trang định hướng | Phương án, lịch trình, nguồn lực |
 | `nhin-lai` | Xong việc hoặc giai đoạn | Mục tiêu và kết quả thật | Chênh lệch, nguyên nhân, việc tiếp tục / dừng / bắt đầu |
