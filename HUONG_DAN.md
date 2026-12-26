@@ -89,7 +89,7 @@ Claude cũng luôn hỏi trước khi tiêu tiền, đăng công khai hoặc g�
 - **Trong một dự án có thư mục file:** Claude lưu vào folder `yeu-cau/` của dự án, lần sau đọc lại được.
 - **Trong cuộc trò chuyện thường:** file có thể không còn ở lần sau. Hãy tải hồ sơ Claude gửi và đính kèm lại khi làm tiếp.
 
-Hỏi đáp có thể chứa thông tin riêng, nên không đưa folder `yeu-cau/` lên repository công khai. Cấu trúc folder xem ở [QUY_TRINH.md](QUY_TRINH.md).
+Hồ sơ của các yêu cầu đang chạy cũng được đưa lên folder [yeu-cau](yeu-cau) của repository này. Repository này công khai, ai cũng đọc được, nên đừng ghi mật khẩu, số thẻ, tên thật hay điểm số của học sinh vào câu trả lời. Cấu trúc folder xem ở [QUY_TRINH.md](QUY_TRINH.md).
 
 ### Ba cách gọi
 

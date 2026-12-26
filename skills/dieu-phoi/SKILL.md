@@ -38,7 +38,7 @@ yeu-cau/
 
 Nếu có thư mục `mau/` cạnh file này thì sao chép mẫu trong đó: `mau/YC-000-mau/` cho mỗi yêu cầu, hai file còn lại chỉ tạo một lần. Không có thì tự tạo theo sơ đồ trên.
 
-**Nơi đặt `yeu-cau/`:** thư mục file của dự án hoặc thư mục làm việc riêng của người dùng. Hỏi đáp có thể chứa thông tin riêng, nên không đưa vào repository công khai. Nếu nơi đang chạy không giữ được file sang lần sau, nói rõ điều đó, và cuối mỗi lượt có thay đổi thì gửi cho người dùng bản hồ sơ để lưu.
+**Nơi đặt `yeu-cau/`:** thư mục file của dự án hoặc thư mục làm việc riêng của người dùng. Hỏi đáp có thể chứa thông tin riêng, nên chỉ đưa vào repository công khai khi người dùng yêu cầu, và đọc lại để lược bỏ thông tin riêng trước mỗi lần đưa lên. Nếu nơi đang chạy không giữ được file sang lần sau, nói rõ điều đó, và cuối mỗi lượt có thay đổi thì gửi cho người dùng bản hồ sơ để lưu.
 
 **Mã:** yêu cầu là `YC-001`, câu hỏi là `Q-001`, giả định là `GD-01`, mục spec là `S-01`. Mã đã cấp thì không dùng lại cho nội dung khác.
 

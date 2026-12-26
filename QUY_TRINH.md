@@ -78,7 +78,7 @@ yeu-cau/
         └── review/           kiểm tra và nghiệm thu
 ```
 
-Folder mẫu để trống nằm ở [skills/dieu-phoi/mau](skills/dieu-phoi/mau). Hồ sơ thật có thể chứa thông tin riêng, nên để ở thư mục file của dự án, không đưa lên repository công khai này.
+Folder mẫu để trống nằm ở [skills/dieu-phoi/mau](skills/dieu-phoi/mau). Hồ sơ thật nằm ở [yeu-cau](yeu-cau). Repository này công khai, nên đọc lại và lược bỏ thông tin riêng trước mỗi lần đưa lên.
 
 ### Hai quy tắc giữ quy trình chặt
 
