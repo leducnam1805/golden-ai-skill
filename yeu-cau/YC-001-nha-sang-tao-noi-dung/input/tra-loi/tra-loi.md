@@ -98,20 +98,20 @@
 
 ## Q-005. Lớp đã đủ điều kiện công khai mời học chưa?
 
-- [ ] a. đã đủ
+- [x] a. đã đủ
 - [ ] b. đang làm thủ tục
 - [ ] c. chưa làm
 - [ ] Tùy bạn
 
-**Trả lời:**
+**Trả lời:** "aCÓ RỒI"
 
-**Người trả lời, ngày:**
+**Người trả lời, ngày:** người dùng, trong cuộc trò chuyện, 2026-12-27
 
-**Trạng thái:** chờ
+**Trạng thái:** đã chốt
 
 > **Review**
 >
-> - Người review, ngày:
-> - Nhận xét:
+> - Người review, ngày: Claude, 2026-12-27
+> - Nhận xét: Trả lời cho câu "lớp đã có giấy phép để mời học công khai chưa". Claude chưa xem giấy tờ.
 > - Cần làm rõ:
-> - Nội dung chốt:
+> - Nội dung chốt: Lớp đã có giấy phép, theo lời người dùng

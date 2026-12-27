@@ -28,7 +28,7 @@ Người review: Claude, cũng là bên viết bản nháp, nên chưa phải g�
 | S-05: không có thông tin tự bịa | Đạt | [Bài viết](../ket-qua/04-bai-viet.md) | |
 | S-06 đến S-09: không vi phạm | Đạt | Cả 8 nội dung | Bản tự quay, nếu có |
 | S-10: người mới làm theo được | **Chưa kiểm tra** | [Hướng dẫn](../ket-qua/05-huong-dan-quay-va-dang.md) | Cần người dùng thử với V1 |
-| S-11: bài mời học có cảnh báo, chỗ trống | Đạt | [B4](../ket-qua/04-bai-viet.md#b4-mời-học-trải-nghiệm) | Tình trạng giấy phép |
+| S-11: bài mời học có cảnh báo, chỗ trống | Đạt | [B4](../ket-qua/04-bai-viet.md#b4-mời-học-trải-nghiệm) | Giấy phép: theo lời người dùng, Claude chưa xem giấy tờ |
 | S-13: khung hình, thời lượng, lời | Đạt: 1080 x 1920, dài 46 đến 51 giây, chữ trên hình khớp kịch bản | [Video](../ket-qua/06-video-dung-san.md) | Chưa thu giọng, chưa thử đăng lên Facebook hay TikTok |
 | S-14: 4 ảnh | Đạt | [Ảnh](../ket-qua/anh) | |
 | S-15: 2 file Scratch | Đạt, chạy bằng máy ảo Scratch | [File](../ket-qua/scratch) | Chưa mở trên trang scratch.mit.edu |

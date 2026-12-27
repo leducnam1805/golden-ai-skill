@@ -1,0 +1,9 @@
+// Dựng video và ảnh xem trước. Cách dùng: xem README.md
+const url=require('url').pathToFileURL(__dirname+'/page.html').href;process.chdir(__dirname);
+const pp=require('puppeteer-core'),fs=require('fs'),{spawn}=require('child_process'),V=require('./data.js');
+(async()=>{const b=await pp.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--no-sandbox','--allow-file-access-from-files']});
+for(const d of ['st','out'])fs.mkdirSync(d,{recursive:true});const mode=process.argv[2];const mk=async()=>{const p=await b.newPage();p.on('pageerror',x=>console.log('ERR',x.message));await p.setViewport({width:1080,height:1920});await p.goto(url);await p.evaluate(()=>Promise.all([document.fonts.load('800 50px B','ắa'),document.fonts.load('500 50px B','ắa')]));return p};
+if(mode=='still'){const p=await mk();for(const id of process.argv.slice(3)){let i=0;for(const s of V[id].segs){await p.evaluate((a,g)=>frame(a,g),id,s.t0+s.d*.85);await p.screenshot({path:`st/${id}-${String(i++).padStart(2,'0')}.jpg`,type:'jpeg',quality:70})}}
+ console.log(await p.evaluate(()=>[blk(4,'v').s.match(/data-src="[^"]*"/)[0],blk(4,'v').w+'x'+blk(4,'v').h]));}
+else await Promise.all(process.argv.slice(3).map(async id=>{const p=await mk(),n=Math.round(V[id].dur*24);const f=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-c:v','mjpeg','-r','24','-i','-','-c:v','libx264','-crf','20','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',`out/${id}.mp4`],{stdio:['pipe','inherit','inherit']});let buf,u=0;for(let i=0;i<n;i++){if(await p.evaluate((a,g)=>frame(a,g),id,i/24)||!buf){buf=await p.screenshot({type:'jpeg',quality:93});u++}if(!f.stdin.write(buf))await new Promise(r=>f.stdin.once('drain',r))}f.stdin.end();await new Promise(r=>f.on('close',r));console.log(id,V[id].dur.toFixed(1)+'s',n,u)}));
+await b.close()})();

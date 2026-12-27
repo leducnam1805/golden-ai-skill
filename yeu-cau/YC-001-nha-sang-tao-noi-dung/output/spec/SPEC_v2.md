@@ -91,7 +91,7 @@ Dấu hiệu thành công là **có phụ huynh nhắn hỏi**, không phải l�
 
 | Mã | Câu hỏi | Đang chặn phần nào |
 |---|---|---|
-| Q-005 | Lớp đã đủ điều kiện công khai mời học chưa? | Chỉ bài viết 4 |
+| | Không còn câu nào. Q-005 đã được người dùng trả lời ngày 2026-12-27: đã có giấy phép | |
 
 ## 9. Lịch sử thay đổi
 

@@ -13,3 +13,4 @@ Làm theo [SPEC v2](../spec/SPEC_v2.md), chốt theo ủy quyền của người
 | 4 video dựng sẵn, chưa có tiếng | [06-video-dung-san.md](06-video-dung-san.md) | S-13 | 2026-12-26 | chờ nghiệm thu |
 | 4 ảnh cho bài viết | [anh/](anh) | S-14 | 2026-12-26 | chờ nghiệm thu |
 | 2 file Scratch mẫu | [scratch/](scratch) | S-15 | 2026-12-26 | chờ nghiệm thu |
+| Mã dựng video, ảnh, file Scratch | [nguon-video/](nguon-video) | S-13 đến S-15 | 2026-12-27 | chờ nghiệm thu |

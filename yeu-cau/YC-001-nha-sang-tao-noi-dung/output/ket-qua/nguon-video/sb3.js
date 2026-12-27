@@ -1,0 +1,12 @@
+// Tạo 2 file Scratch mẫu rồi chạy thử bằng máy ảo Scratch. Chạy sau img.js
+process.chdir(__dirname);
+const Z=require('jszip'),fs=require('fs'),cr=require('crypto'),VM=require('scratch-vm');const md=b=>cr.createHash('md5').update(b).digest('hex');
+const catS=fs.readFileSync('sb/cat.svg'),bg=Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360"><rect width="480" height="360" fill="#DDF0FA"/><rect y="250" width="480" height="110" fill="#A9D9A0"/></svg>');
+const cos=(b,name,x,y)=>({assetId:md(b),name,md5ext:md(b)+'.svg',dataFormat:'svg',rotationCenterX:x,rotationCenterY:y});
+function proj(loop){const b={};const add=(id,opcode,parent,next,inputs={},fields={},x={})=>b[id]={opcode,next,parent,inputs,fields,shadow:false,topLevel:!parent,...(!parent?{x:80,y:80}:{}),...x};
+add('h','event_whenflagclicked',null,loop?'f':'i');if(loop)add('f','control_forever','h',null,{SUBSTACK:[2,'i']});
+add('i','control_if',loop?'f':'h',null,{CONDITION:[2,'k'],SUBSTACK:[2,'m']});add('k','sensing_keypressed','i',null,{KEY_OPTION:[1,'o']});add('o','sensing_keyoptions','k',null,{},{KEY_OPTION:['right arrow',null]},{shadow:true});add('m','motion_changexby','i',null,{DX:[1,[4,'10']]});
+const base={variables:{},lists:{},broadcasts:{},comments:{},currentCostume:0,sounds:[],volume:100};
+return JSON.stringify({targets:[{...base,isStage:true,name:'Stage',blocks:{},costumes:[cos(bg,'san co',240,180)],layerOrder:0,tempo:60,videoTransparency:50,videoState:'on',textToSpeechLanguage:null},{...base,isStage:false,name:'Mèo',blocks:b,costumes:[cos(catS,'meo',135,130)],layerOrder:1,visible:true,x:-150,y:-30,size:60,direction:90,draggable:false,rotationStyle:'all around'}],monitors:[],extensions:[],meta:{semver:'3.0.0',vm:'0.2.0',agent:''}})}
+(async()=>{for(const[n,l]of[['meo-chay',true],['meo-dung-yen-co-loi',false]]){const z=new Z();z.file('project.json',proj(l));z.file(md(catS)+'.svg',catS);z.file(md(bg)+'.svg',bg);const buf=await z.generateAsync({type:'nodebuffer',compression:'DEFLATE'});fs.writeFileSync(`sb/${n}.sb3`,buf);
+const vm=new VM();await vm.loadProject(fs.readFileSync(`sb/${n}.sb3`));const r=vm.runtime;r.currentStepTime=33;vm.greenFlag();for(let i=0;i<5;i++)r._step();const t=r.targets[1],a=t.x;vm.postIOData('keyboard',{key:'ArrowRight',isDown:true});r._step();console.log(n,a,'->',t.x>a?'chạy':'đứng yên')}process.exit(0)})().catch(e=>{console.error(e);process.exit(1)});

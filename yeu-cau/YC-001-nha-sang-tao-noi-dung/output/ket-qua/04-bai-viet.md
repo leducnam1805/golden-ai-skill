@@ -52,7 +52,7 @@ Bản nháp, tương ứng S-05, S-07, S-09, S-11. B1, B2, B3 dùng được nga
 
 ## B4. Mời học trải nghiệm
 
-> **Dừng lại trước khi đăng.** Chỉ đăng khi đã xác nhận lớp đủ điều kiện mời học công khai, và mọi chỗ trong ngoặc vuông là thông tin thật.
+> **Trước khi đăng:** người dùng cho biết lớp đã có giấy phép (Q-005, 2026-12-27). Còn lại là điền thông tin thật vào mọi chỗ trong ngoặc vuông.
 
 > Bốn tuần qua mình đã chia sẻ vài việc nhỏ để anh chị thử cùng con. Nếu con muốn tự tay làm một trò chơi, GOLDEN FUTURE KIDS có buổi trải nghiệm:
 >

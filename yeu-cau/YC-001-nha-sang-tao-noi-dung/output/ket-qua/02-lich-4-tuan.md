@@ -11,7 +11,7 @@ Bản nháp, tương ứng S-03 và S-12. "Tuần 1" là tuần bạn bắt đ�
 | B3 | 3 | Thứ Ba | Bài viết | [4 thỏa thuận dùng máy](04-bai-viet.md#b3-4-thỏa-thuận-dùng-máy) | Bố mẹ đồng hành |
 | V3 | 3 | Thứ Sáu | Video | [Con hỏi AI: 3 câu bố mẹ nên hỏi lại](03-kich-ban-video.md#v3-con-hỏi-ai-3-câu-bố-mẹ-nên-hỏi-lại) | Bố mẹ đồng hành |
 | V4 | 4 | Thứ Ba | Video | [Vì sao con mèo đứng yên?](03-kich-ban-video.md#v4-vì-sao-con-mèo-đứng-yên) | Con làm được gì |
-| B4 | 4 | Thứ Sáu | Bài viết | [Mời học trải nghiệm](04-bai-viet.md#b4-mời-học-trải-nghiệm), **chỉ đăng khi đủ điều kiện** | Về lớp học |
+| B4 | 4 | Thứ Sáu | Bài viết | [Mời học trải nghiệm](04-bai-viet.md#b4-mời-học-trải-nghiệm), **điền đủ chỗ trống rồi mới đăng** | Về lớp học |
 
 Thứ Ba và thứ Sáu là gợi ý để giữ nhịp, chưa có số liệu cho thấy ngày nào tốt hơn.
 
