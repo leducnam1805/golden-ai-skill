@@ -12,6 +12,9 @@ Người review: Claude, cũng là bên viết bản nháp, nên chưa phải g�
 | Kịch bản video | v1, chờ duyệt | Đạt sau khi sửa | Câu kết V4 dễ nghe như trách con; V2, V3 xưng "mẹ" dù chưa biết ai đọc; V2 nói chắc một điều chưa có nguồn. Đã sửa cả ba | 2026-12-26 |
 | Bài viết | v1, chờ duyệt | Đạt sau khi sửa | B4 hứa thay người dùng là lớp không quay phim; đã đưa vào ngoặc vuông | 2026-12-26 |
 | Hướng dẫn quay và đăng | v1, chờ duyệt | Đạt | Không có | 2026-12-26 |
+| Video dựng sẵn | v2 | Đạt sau khi sửa | Chữ đề bài V3 chạm mép khung; dấu hỏi V4 đè lên tai mèo. Đã sửa | 2026-12-26 |
+| Ảnh bài viết, file Scratch | v2 | Đạt | Không có | 2026-12-26 |
+| Bài viết B1 | v2 | Đạt | Bỏ chỗ trống tên và vai trò, nên đăng được mà không cần điền thêm | 2026-12-26 |
 
 ## Nghiệm thu
 
@@ -23,9 +26,12 @@ Người review: Claude, cũng là bên viết bản nháp, nên chưa phải g�
 | S-04: lời thoại tối đa 170 tiếng | Đạt, 116 đến 131 tiếng | [Kịch bản](../ket-qua/03-kich-ban-video.md) | Chưa đọc thử và bấm giờ |
 | S-04: lời giải thích Scratch đúng | Đạt. Chạy hai chương trình bằng máy ảo Scratch: có "liên tục" thì mèo di chuyển, bỏ đi thì đứng yên | V1 và V4 | Chưa thao tác trên giao diện Scratch; tên khối tiếng Việt có thể hơi khác |
 | S-05: không có thông tin tự bịa | Đạt | [Bài viết](../ket-qua/04-bai-viet.md) | |
-| S-06 đến S-09: không vi phạm | Đạt | Cả 8 nội dung | Cảnh quay thật chưa có |
+| S-06 đến S-09: không vi phạm | Đạt | Cả 8 nội dung | Bản tự quay, nếu có |
 | S-10: người mới làm theo được | **Chưa kiểm tra** | [Hướng dẫn](../ket-qua/05-huong-dan-quay-va-dang.md) | Cần người dùng thử với V1 |
 | S-11: bài mời học có cảnh báo, chỗ trống | Đạt | [B4](../ket-qua/04-bai-viet.md#b4-mời-học-trải-nghiệm) | Tình trạng giấy phép |
+| S-13: khung hình, thời lượng, lời | Đạt: 1080 x 1920, dài 46 đến 51 giây, chữ trên hình khớp kịch bản | [Video](../ket-qua/06-video-dung-san.md) | Chưa thu giọng, chưa thử đăng lên Facebook hay TikTok |
+| S-14: 4 ảnh | Đạt | [Ảnh](../ket-qua/anh) | |
+| S-15: 2 file Scratch | Đạt, chạy bằng máy ảo Scratch | [File](../ket-qua/scratch) | Chưa mở trên trang scratch.mit.edu |
 | S-12: có chỗ ghi cho 8 nội dung | Đạt | [Bảng theo dõi](../ket-qua/02-lich-4-tuan.md#bảng-theo-dõi) | |
 
-- **Người dùng nghiệm thu:** chưa. Spec cũng chưa được duyệt.
+- **Người dùng nghiệm thu:** chưa. Spec v2 được chốt theo ủy quyền, chưa phải là nghiệm thu.

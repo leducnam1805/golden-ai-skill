@@ -6,4 +6,4 @@ Trạng thái: hỏi đáp, chờ duyệt spec, đang làm, chờ nghiệm thu, 
 
 | Mã | Tên | Người yêu cầu | Mục tiêu | Đối tượng | Kết quả cần có | Phạm vi | Trạng thái | Liên quan |
 |---|---|---|---|---|---|---|---|---|
-| YC-001 | Làm nhà sáng tạo nội dung | Chủ dự án | Phụ huynh biết tới và nhắn hỏi lớp (giả định GD-01) | Phụ huynh có con 7 đến 11 tuổi (giả định GD-02) | Định hướng kênh, lịch, 4 kịch bản, 4 bài viết | 4 tuần, dưới 5 giờ mỗi tuần (giả định GD-03) | chờ duyệt spec, đã có bản nháp để xem | |
+| YC-001 | Làm nhà sáng tạo nội dung | Chủ dự án | Phụ huynh biết tới và nhắn hỏi lớp (GD-01, chốt theo ủy quyền) | Phụ huynh có con 7 đến 11 tuổi (GD-02, chốt theo ủy quyền) | Định hướng kênh, lịch, 4 video, 4 bài viết kèm ảnh | 4 tuần, dưới 5 giờ mỗi tuần (GD-03, chốt theo ủy quyền) | chờ nghiệm thu | |

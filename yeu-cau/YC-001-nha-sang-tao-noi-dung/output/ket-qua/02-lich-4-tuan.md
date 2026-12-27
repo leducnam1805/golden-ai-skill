@@ -17,15 +17,15 @@ Thứ Ba và thứ Sáu là gợi ý để giữ nhịp, chưa có số liệu c
 
 ## Thời gian mỗi tuần
 
-Ước tính cho người mới, chưa đo:
+Ước tính, chưa đo:
 
-| Việc | Giờ |
-|---|---|
-| Đọc và sửa kịch bản, bài viết theo lời của mình | 0,5 |
-| Quay và thu tiếng | 1,5 |
-| Dựng, thêm chữ | 1,5 |
-| Đăng, trả lời bình luận và tin nhắn | 1,0 |
-| **Tổng** | **4,5** |
+| Việc | Dùng video dựng sẵn (giờ) | Tự quay (giờ) |
+|---|---|---|
+| Đọc và sửa lời theo ý mình | 0,5 | 0,5 |
+| Thu giọng, hoặc quay và thu | 0,5 | 1,5 |
+| Dựng, thêm chữ | 0 | 1,5 |
+| Đăng, trả lời bình luận và tin nhắn | 1,0 | 1,0 |
+| **Tổng** | **2,0** | **4,5** |
 
 Tuần nào bận thì giữ video, bỏ bài viết.
 

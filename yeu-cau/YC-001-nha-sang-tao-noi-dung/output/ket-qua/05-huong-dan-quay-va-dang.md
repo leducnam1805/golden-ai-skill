@@ -2,7 +2,9 @@
 
 Bản nháp, tương ứng S-08, S-10. Dành cho người chưa từng quay.
 
-## Cần có
+**Dùng video dựng sẵn** thì bỏ qua phần quay: xem [cách thêm giọng](06-video-dung-san.md#thêm-giọng-của-bạn), rồi tới phần kiểm tra trước khi đăng.
+
+## Cần có, nếu tự quay
 
 - Điện thoại có máy quay, và chỗ kê để điện thoại không rung.
 - Máy tính mở được [Scratch](https://scratch.mit.edu) cho V1 và V4.

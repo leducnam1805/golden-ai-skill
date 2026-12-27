@@ -1,10 +1,12 @@
 # 4 kịch bản video
 
-Bản nháp, tương ứng S-04, S-06 đến S-09. Khung dọc, dưới 1 phút. Chỉ quay tay, màn hình, đồ vật. Đọc thử thành tiếng và sửa theo cách nói của bạn trước khi quay.
+Bản nháp, tương ứng S-04, S-06 đến S-09. Khung dọc, dưới 1 phút.
+
+**Bốn video đã được [dựng sẵn](06-video-dung-san.md)** bằng hình vẽ, dùng đúng lời thoại dưới đây. Bảng cảnh quay chỉ cần khi bạn muốn tự quay bản riêng.
 
 ## V1. 15 phút: xem hay làm?
 
-**Chuẩn bị:** máy tính mở sẵn Scratch, có nhân vật mèo mặc định. Ghép bốn khối: "khi bấm lá cờ xanh", "liên tục", "nếu phím mũi tên phải được bấm", "thay đổi x một lượng 10". Khối "nếu" nằm trong khối "liên tục".
+**Chuẩn bị:** máy tính mở sẵn Scratch, có nhân vật mèo mặc định. Ghép bốn khối: "Khi bấm vào lá cờ xanh", "liên tục", "nếu <phím mũi tên phải được bấm?> thì", "thay đổi x một lượng 10". Khối "nếu" nằm trong khối "liên tục".
 
 | Cảnh | Hình | Chữ trên màn hình |
 |---|---|---|

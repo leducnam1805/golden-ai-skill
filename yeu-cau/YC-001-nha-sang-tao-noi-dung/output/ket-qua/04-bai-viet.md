@@ -1,10 +1,10 @@
 # 4 bài viết
 
-Bản nháp, tương ứng S-05, S-07, S-09, S-11. Chỗ trong ngoặc vuông là thông tin thật mà chỉ bạn biết. Chưa điền thì chưa đăng.
+Bản nháp, tương ứng S-05, S-07, S-09, S-11. B1, B2, B3 dùng được ngay. Riêng B4 còn chỗ trong ngoặc vuông là thông tin thật mà chỉ bạn biết, chưa điền thì chưa đăng.
 
 ## B1. Vì sao có trang này
 
-> Chào anh chị, mình là [tên bạn muốn dùng], đang làm [vai trò của bạn] tại GOLDEN FUTURE KIDS.
+> Chào anh chị, đây là trang của GOLDEN FUTURE KIDS.
 >
 > Mình lập trang này vì một câu hỏi: con ngồi máy tính thì có thể làm ra được gì, ngoài xem và chơi?
 >
@@ -14,9 +14,9 @@ Bản nháp, tương ứng S-05, S-07, S-09, S-11. Chỗ trong ngoặc vuông l�
 > – Không đăng hình hay tên của các bạn nhỏ ở đây.
 > – Không hứa con sẽ giỏi sau vài buổi.
 >
-> Anh chị đang băn khoăn điều gì nhất khi con dùng máy tính? Mình đọc hết bình luận và sẽ chọn câu hỏi để làm nội dung tuần sau.
+> Anh chị đang băn khoăn điều gì nhất khi con dùng máy tính? Anh chị viết ở bình luận nhé, mình sẽ chọn câu hỏi để làm nội dung tuần sau.
 
-**Ảnh kèm:** bàn làm việc với máy tính, không có người.
+**Ảnh kèm:** [B1.png](anh/B1.png)
 
 ## B2. Trò chơi "bố mẹ là rô-bốt"
 
@@ -33,7 +33,7 @@ Bản nháp, tương ứng S-05, S-07, S-09, S-11. Chỗ trong ngoặc vuông l�
 >
 > Nhớ dọn đồ dễ vấp trước khi chơi nhé. Nhà anh chị mất mấy lần sửa lệnh thì lấy được sách?
 
-**Ảnh kèm:** một quyển sách trên bàn, vài mũi tên giấy dán dưới sàn.
+**Ảnh kèm:** [B2.png](anh/B2.png)
 
 ## B3. 4 thỏa thuận dùng máy
 
@@ -48,7 +48,7 @@ Bản nháp, tương ứng S-05, S-07, S-09, S-11. Chỗ trong ngoặc vuông l�
 >
 > Đây là gợi ý để bắt đầu, mỗi nhà một khác. Nhà mình sẽ thêm điều số 5 là gì?
 
-**Ảnh kèm:** tờ giấy viết tay 4 điều, do bạn tự viết.
+**Ảnh kèm:** [B3.png](anh/B3.png)
 
 ## B4. Mời học trải nghiệm
 
@@ -70,4 +70,4 @@ Bản nháp, tương ứng S-05, S-07, S-09, S-11. Chỗ trong ngoặc vuông l�
 >
 > Anh chị nhắn tin cho trang tuổi của con và khung giờ phù hợp. Anh chị chưa cần gửi tên hay trường của con.
 
-**Ảnh kèm:** màn hình trò chơi mẫu do bạn tự làm.
+**Ảnh kèm:** [B4.png](anh/B4.png)

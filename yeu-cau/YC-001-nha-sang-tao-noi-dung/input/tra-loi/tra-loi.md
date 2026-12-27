@@ -8,91 +8,91 @@
 
 ## Q-001. Mục đích chính của kênh?
 
-- [ ] a. thu hút phụ huynh cho GOLDEN FUTURE KIDS
+- [x] a. thu hút phụ huynh cho GOLDEN FUTURE KIDS
 - [ ] b. xây thương hiệu cá nhân
 - [ ] c. kiếm tiền từ kênh
 - [ ] d. không phải kênh của mình, mà là agent AI làm nội dung
 - [ ] Tùy bạn
 
-**Trả lời:**
+**Trả lời:** a. Phù hợp với đề án: GOLDEN FUTURE KIDS là kênh tiếp cận khách hàng. Đây là lựa chọn của Claude, không phải lời người dùng.
 
-**Người trả lời, ngày:**
+**Người trả lời, ngày:** Claude, theo ủy quyền của người dùng "ban tự trả lời và làm giúp mình nhé", 2026-12-26
 
-**Trạng thái:** chờ
+**Trạng thái:** đã chốt
 
 > **Review**
 >
-> - Người review, ngày:
-> - Nhận xét:
+> - Người review, ngày: Claude, 2026-12-26. Người trả lời và người review là một, do người dùng ủy quyền.
+> - Nhận xét: Không mâu thuẫn với các câu khác. Người dùng đổi được bất cứ lúc nào.
 > - Cần làm rõ:
-> - Nội dung chốt:
+> - Nội dung chốt: Kênh để thu hút phụ huynh cho GOLDEN FUTURE KIDS (GD-01)
 
 ---
 
 ## Q-002. Người xem chính là ai?
 
-- [ ] a. phụ huynh tiểu học
+- [x] a. phụ huynh tiểu học
 - [ ] b. giáo viên
 - [ ] c. học sinh
 - [ ] d. người khác (viết ở dòng Trả lời)
 - [ ] Tùy bạn
 
-**Trả lời:**
+**Trả lời:** a. Phụ huynh là người quyết định cho con học. Đây là lựa chọn của Claude, không phải lời người dùng.
 
-**Người trả lời, ngày:**
+**Người trả lời, ngày:** Claude, theo ủy quyền của người dùng "ban tự trả lời và làm giúp mình nhé", 2026-12-26
 
-**Trạng thái:** chờ
+**Trạng thái:** đã chốt
 
 > **Review**
 >
-> - Người review, ngày:
-> - Nhận xét:
+> - Người review, ngày: Claude, 2026-12-26. Người trả lời và người review là một, do người dùng ủy quyền.
+> - Nhận xét: Không mâu thuẫn với các câu khác. Người dùng đổi được bất cứ lúc nào.
 > - Cần làm rõ:
-> - Nội dung chốt:
+> - Nội dung chốt: Phụ huynh có con 7 đến 11 tuổi (GD-02)
 
 ---
 
 ## Q-003. Mỗi tuần dành được bao nhiêu thời gian?
 
-- [ ] a. dưới 5 giờ
+- [x] a. dưới 5 giờ
 - [ ] b. 5 đến 10 giờ
 - [ ] c. trên 10 giờ
 - [ ] Tùy bạn
 
-**Trả lời:**
+**Trả lời:** a. Chọn mức thấp để dễ giữ nhịp. Đây là lựa chọn của Claude, không phải lời người dùng.
 
-**Người trả lời, ngày:**
+**Người trả lời, ngày:** Claude, theo ủy quyền của người dùng "ban tự trả lời và làm giúp mình nhé", 2026-12-26
 
-**Trạng thái:** chờ
+**Trạng thái:** đã chốt
 
 > **Review**
 >
-> - Người review, ngày:
-> - Nhận xét:
+> - Người review, ngày: Claude, 2026-12-26. Người trả lời và người review là một, do người dùng ủy quyền.
+> - Nhận xét: Không mâu thuẫn với các câu khác. Người dùng đổi được bất cứ lúc nào.
 > - Cần làm rõ:
-> - Nội dung chốt:
+> - Nội dung chốt: Dưới 5 giờ mỗi tuần (GD-03)
 
 ---
 
 ## Q-004. Bạn muốn xuất hiện thế nào?
 
 - [ ] a. lên hình
-- [ ] b. chỉ dùng giọng nói
+- [x] b. chỉ dùng giọng nói
 - [ ] c. không lộ cả mặt lẫn giọng
 - [ ] Tùy bạn
 
-**Trả lời:**
+**Trả lời:** b. Không cần lộ mặt, dễ bắt đầu. Đây là lựa chọn của Claude, không phải lời người dùng.
 
-**Người trả lời, ngày:**
+**Người trả lời, ngày:** Claude, theo ủy quyền của người dùng "ban tự trả lời và làm giúp mình nhé", 2026-12-26
 
-**Trạng thái:** chờ
+**Trạng thái:** đã chốt
 
 > **Review**
 >
-> - Người review, ngày:
-> - Nhận xét:
+> - Người review, ngày: Claude, 2026-12-26. Người trả lời và người review là một, do người dùng ủy quyền.
+> - Nhận xét: Không mâu thuẫn với các câu khác. Người dùng đổi được bất cứ lúc nào.
 > - Cần làm rõ:
-> - Nội dung chốt:
+> - Nội dung chốt: Chỉ dùng giọng nói (GD-04)
 
 ---
 
